@@ -1,0 +1,1887 @@
+question_id,question_text,option_a,option_b,option_c,option_d,correct_answer,domain,topic,difficulty_level
+Q00001,"What is the output of the following Bash command?
+echo $((38 + 23))",61,49,56,58,A,DevOps,Shell Scripting,22
+Q00002,"What is the output of the following Bash command?
+echo $((38 - 70))",-30,-31,-29,-32,D,DevOps,Shell Scripting,15
+Q00003,"What is the output of the following Bash command?
+echo $((44 - 10))",23,34,38,32,B,DevOps,Shell Scripting,29
+Q00004,"What does the following cron expression mean?
+0 4 * * *",Runs once every day at 14:00,Runs once every day at 01:00,Runs once every day at 04:00,Runs once every day at 08:00,C,DevOps,CI/CD,51
+Q00005,"What is the output of the following Bash command?
+echo $((31 * 9))",303,279,297,252,B,DevOps,Shell Scripting,26
+Q00006,"What is the output of the following Bash command?
+echo $((23 + 66))",77,90,83,89,D,DevOps,Shell Scripting,21
+Q00007,Which Git command stages changes for the next commit?,git commit,git stage only,git add,git track,C,DevOps,Git Version Control,36
+Q00008,"What is the output of the following Bash command?
+echo $((49 - 12))",44,30,40,37,D,DevOps,Shell Scripting,25
+Q00009,"What is the output of the following Bash command?
+echo $((42 + 58))",76,100,104,88,B,DevOps,Shell Scripting,18
+Q00010,"What does the following cron expression mean?
+30 9 * * *",Runs once every day at 12:30,Runs once every day at 22:30,Runs once every day at 09:30,Runs once every day at 19:30,C,DevOps,CI/CD,43
+Q00011,"What is the output of the following Bash command?
+echo $((69 - 76))",-5,-7,-4,-6,B,DevOps,Shell Scripting,21
+Q00012,"What is the output of the following Bash command?
+echo $((56 * 94))",4507,5264,4661,5568,B,DevOps,Shell Scripting,31
+Q00013,"What is the output of the following Bash command?
+echo $((73 + 42))",115,131,92,82,A,DevOps,Shell Scripting,19
+Q00014,"What is the output of the following Bash command?
+echo $((77 - 46))",40,25,28,31,D,DevOps,Shell Scripting,26
+Q00015,"What is the output of the following Bash script?
+for i in $(seq 1 5); do echo $i; done | wc -l",2,5,4,8,B,DevOps,Shell Scripting,36
+Q00016,"What is the output of the following Bash command?
+echo $((50 * 99))",3811,4950,5604,5074,B,DevOps,Shell Scripting,23
+Q00017,"What is the output of the following Bash command?
+echo $((58 - 66))",-7,-6,-5,-8,D,DevOps,Shell Scripting,26
+Q00018,"What is the output of the following Bash command?
+echo $((52 + 80))",120,134,135,132,D,DevOps,Shell Scripting,33
+Q00019,"What is the output of the following Bash script?
+for i in $(seq 1 4); do echo $i; done | wc -l",6,4,3,1,B,DevOps,Shell Scripting,40
+Q00020,Which Git command uploads local commits to a remote repository?,git commit,git pull,git fetch,git push,D,DevOps,Git Version Control,24
+Q00021,"What is the output of the following Bash command?
+echo $((56 + 1))",72,73,49,57,D,DevOps,Shell Scripting,20
+Q00022,"What is the output of the following Bash command?
+echo $((17 + 75))",91,85,92,117,C,DevOps,Shell Scripting,29
+Q00023,"What is the output of the following Bash command?
+echo $((12 - 76))",-63,-62,-61,-64,D,DevOps,Shell Scripting,32
+Q00024,"What is the output of the following Bash command?
+echo $((70 * 15))",1082,1263,1050,816,C,DevOps,Shell Scripting,27
+Q00025,"What does the following cron expression mean?
+0 2 * * *",Runs once every day at 06:00,Runs once every day at 23:00,Runs once every day at 09:00,Runs once every day at 02:00,D,DevOps,CI/CD,53
+Q00026,"What is the output of the following Bash command?
+echo $((47 + 13))",45,60,71,49,B,DevOps,Shell Scripting,17
+Q00027,What is the default port number used by SSH?,22,23,80,443,A,DevOps,Networking,25
+Q00028,"What is the output of the following Bash command?
+echo $((60 * 39))",2456,2596,2340,2644,C,DevOps,Shell Scripting,32
+Q00029,"What is the output of the following Bash command?
+echo $((23 - 42))",-18,-19,-17,-16,B,DevOps,Shell Scripting,32
+Q00030,Which Linux command creates a new empty file or updates a file's timestamp?,mkfile,new,touch,create,C,DevOps,Linux Commands,32
+Q00031,"What is the output of the following Bash command?
+echo $((48 - 57))",-7,-8,-6,-9,D,DevOps,Shell Scripting,28
+Q00032,"What is the output of the following Bash command?
+echo $((45 - 85))",-39,-37,-40,-38,C,DevOps,Shell Scripting,32
+Q00033,"What is the output of the following Bash command?
+echo $((28 * 25))",560,537,700,644,C,DevOps,Shell Scripting,20
+Q00034,"What is the output of the following Bash command?
+echo $((35 - 16))",17,19,14,20,B,DevOps,Shell Scripting,24
+Q00035,Which Kubernetes object stores non-sensitive configuration data as key-value pairs?,ConfigMap,Secret,Namespace,Pod,A,DevOps,Kubernetes,52
+Q00036,"What is the output of the following Bash command?
+echo $((1 * 28))",23,30,28,29,C,DevOps,Shell Scripting,22
+Q00037,"What does the following cron expression mean?
+30 11 * * *",Runs once every day at 04:30,Runs once every day at 03:30,Runs once every day at 11:30,Runs once every day at 02:30,C,DevOps,CI/CD,57
+Q00038,"What is the output of the following Bash command?
+echo $((76 + 63))",139,154,127,100,A,DevOps,Shell Scripting,28
+Q00039,"What is the output of the following Bash command?
+echo $((11 * 51))",628,599,561,698,C,DevOps,Shell Scripting,23
+Q00040,"What does the following cron expression mean?
+30 1 * * *",Runs once every day at 01:30,Runs once every day at 16:30,Runs once every hour at minute 45,Runs once every day at 21:30,A,DevOps,CI/CD,45
+Q00041,"What is the output of the following Bash command?
+echo $((73 * 66))",4256,5657,4227,4818,D,DevOps,Shell Scripting,31
+Q00042,"What is the output of the following Bash command?
+echo $((82 + 55))",102,144,176,137,D,DevOps,Shell Scripting,27
+Q00043,"What is the output of the following Bash command?
+echo $((6 + 77))",102,58,101,83,D,DevOps,Shell Scripting,25
+Q00044,"What does the following cron expression mean?
+0 1 * * *",Runs once every day at 04:00,Runs once every day at 19:00,Runs once every day at 01:00,Runs once every day at 10:00,C,DevOps,CI/CD,39
+Q00045,"What is the output of the following Bash command?
+echo $((21 * 13))",335,273,312,218,B,DevOps,Shell Scripting,24
+Q00046,Which Git command applies a specific commit from one branch onto another?,git cherry-pick,git rebase,git apply,git merge,A,DevOps,Git Version Control,45
+Q00047,"What is the output of the following Bash command?
+echo $((25 - 47))",-21,-22,-19,-20,B,DevOps,Shell Scripting,19
+Q00048,"What is the output of the following Bash command?
+echo $((19 * 71))",1184,1349,1030,1338,B,DevOps,Shell Scripting,23
+Q00049,"What is the output of the following Bash command?
+echo $((69 + 19))",107,88,97,99,B,DevOps,Shell Scripting,23
+Q00050,"What is the output of the following Bash command?
+echo $((42 * 71))",2587,2885,3463,2982,D,DevOps,Shell Scripting,23
+Q00051,"What is the output of the following Bash command?
+echo $((39 - 96))",-54,-55,-56,-57,D,DevOps,Shell Scripting,20
+Q00052,"What is the output of the following Bash command?
+echo $((46 - 93))",-45,-47,-46,-44,B,DevOps,Shell Scripting,22
+Q00053,"What is the output of the following Bash command?
+echo $((81 + 98))",179,207,205,157,A,DevOps,Shell Scripting,16
+Q00054,"What is the output of the following Bash command?
+echo $((59 * 43))",2172,2923,2539,2537,D,DevOps,Shell Scripting,15
+Q00055,"What is the output of the following Bash command?
+echo $((34 - 12))",22,30,12,19,A,DevOps,Shell Scripting,17
+Q00056,"What is the output of the following Bash command?
+echo $((80 - 15))",65,80,57,51,A,DevOps,Shell Scripting,35
+Q00057,"What is the output of the following Bash command?
+echo $((31 + 56))",83,110,87,91,C,DevOps,Shell Scripting,32
+Q00058,"What is the output of the following Bash command?
+echo $((67 - 30))",44,37,28,38,B,DevOps,Shell Scripting,18
+Q00059,"What does the following cron expression mean?
+45 13 * * *",Runs once every day at 09:45,Runs once every day at 13:45,Runs once every hour at minute 15,Runs once every day at 01:45,B,DevOps,CI/CD,47
+Q00060,"What is the output of the following Bash command?
+echo $((45 - 7))",43,40,32,38,D,DevOps,Shell Scripting,21
+Q00061,"What does the following cron expression mean?
+45 8 * * *",Runs once every day at 16:45,Runs once every day at 00:45,Runs once every day at 08:45,Runs once every day at 10:45,C,DevOps,CI/CD,35
+Q00062,"What does the following cron expression mean?
+30 16 * * *",Runs once every day at 01:30,Runs once every day at 15:30,Runs once every day at 22:30,Runs once every day at 16:30,D,DevOps,CI/CD,38
+Q00063,"What is the output of the following Bash command?
+echo $((52 - 74))",-22,-20,-19,-21,A,DevOps,Shell Scripting,17
+Q00064,"What is the output of the following Bash command?
+echo $((3 - 35))",-31,-30,-32,-29,C,DevOps,Shell Scripting,32
+Q00065,"What is the output of the following Bash command?
+echo $((91 + 100))",191,215,140,149,A,DevOps,Shell Scripting,23
+Q00066,"What is the output of the following Bash command?
+echo $((2 + 79))",99,106,98,81,D,DevOps,Shell Scripting,16
+Q00067,"What is the output of the following Bash command?
+echo $((40 - 90))",-50,-49,-47,-48,A,DevOps,Shell Scripting,20
+Q00068,"What is the output of the following Bash command?
+echo $((83 - 63))",10,17,30,20,D,DevOps,Shell Scripting,27
+Q00069,Which HTTP status code indicates the client is not authorized and must authenticate?,400 Bad Request,401 Unauthorized,403 Forbidden,404 Not Found,B,DevOps,Networking,35
+Q00070,"What is the output of the following Bash command?
+echo $((75 * 21))",1931,1575,1962,1742,B,DevOps,Shell Scripting,26
+Q00071,"What is the output of the following Bash command?
+echo $((51 + 54))",92,105,76,123,B,DevOps,Shell Scripting,29
+Q00072,"What is the output of the following Bash command?
+echo $((42 * 39))",1638,1365,1736,1775,A,DevOps,Shell Scripting,17
+Q00073,"What is the output of the following Bash command?
+echo $((85 + 86))",171,193,174,131,A,DevOps,Shell Scripting,20
+Q00074,"What is the output of the following Bash command?
+echo $((23 - 63))",-37,-38,-40,-39,C,DevOps,Shell Scripting,15
+Q00075,"What is the output of the following Bash command?
+echo $((4 + 8))",12,20,15,8,A,DevOps,Shell Scripting,25
+Q00076,"What is the output of the following Bash command?
+echo $((35 + 58))",101,91,93,73,C,DevOps,Shell Scripting,30
+Q00077,"What is the output of the following Bash command?
+echo $((91 - 63))",28,22,20,30,A,DevOps,Shell Scripting,23
+Q00078,"What is the output of the following Bash command?
+echo $((95 + 91))",231,232,171,186,D,DevOps,Shell Scripting,34
+Q00079,"What is the output of the following Bash command?
+echo $((2 + 53))",69,55,68,70,B,DevOps,Shell Scripting,21
+Q00080,"What is the output of the following Bash command?
+echo $((12 * 16))",216,220,244,192,D,DevOps,Shell Scripting,19
+Q00081,"What is the output of the following Bash command?
+echo $((65 + 71))",166,136,98,109,B,DevOps,Shell Scripting,24
+Q00082,"What is the output of the following Bash command?
+echo $((34 + 95))",129,165,158,93,A,DevOps,Shell Scripting,19
+Q00083,"What is the output of the following Bash command?
+echo $((98 - 13))",85,79,105,94,A,DevOps,Shell Scripting,30
+Q00084,"What is the output of the following Bash command?
+echo $((49 - 76))",-27,-25,-26,-24,A,DevOps,Shell Scripting,25
+Q00085,"What is the output of the following Bash command?
+echo $((68 * 81))",5974,5780,5508,6704,C,DevOps,Shell Scripting,22
+Q00086,"What is the output of the following Bash command?
+echo $((74 - 37))",37,26,36,29,A,DevOps,Shell Scripting,32
+Q00087,"What is the output of the following Bash command?
+echo $((98 + 99))",237,197,207,201,B,DevOps,Shell Scripting,17
+Q00088,"What is the output of the following Bash command?
+echo $((89 * 57))",5073,4260,5241,4020,A,DevOps,Shell Scripting,15
+Q00089,"What does the following cron expression mean?
+15 6 * * *",Runs once every day at 06:15,Runs once every day at 18:15,Runs once every day at 07:15,Runs once every day at 23:15,A,DevOps,CI/CD,59
+Q00090,"What is the output of the following Bash command?
+echo $((54 - 30))",17,20,26,24,D,DevOps,Shell Scripting,19
+Q00091,"What is the output of the following Bash command?
+echo $((77 + 46))",141,122,157,123,D,DevOps,Shell Scripting,32
+Q00092,"What is the output of the following Bash command?
+echo $((50 + 89))",135,107,150,139,D,DevOps,Shell Scripting,23
+Q00093,"What is the output of the following Bash command?
+echo $((29 + 49))",78,98,62,54,A,DevOps,Shell Scripting,35
+Q00094,"What is the output of the following Bash command?
+echo $((49 + 83))",102,132,96,99,B,DevOps,Shell Scripting,24
+Q00095,"What is the output of the following Bash command?
+echo $((38 * 27))",1026,865,857,1241,A,DevOps,Shell Scripting,18
+Q00096,What is the default port number used by PostgreSQL?,27017,5432,6379,3306,B,DevOps,Networking,19
+Q00097,Which Linux command is used to securely connect to a remote server via SSH protocol?,ssh,telnet,ftp,scp,A,DevOps,Linux Commands,30
+Q00098,"What is the output of the following Bash command?
+echo $((62 * 69))",4278,4182,3626,3542,A,DevOps,Shell Scripting,32
+Q00099,"What is the output of the following Bash command?
+echo $((19 - 32))",-11,-12,-10,-13,D,DevOps,Shell Scripting,19
+Q00100,"What is the output of the following Bash command?
+echo $((70 * 66))",4498,5534,4929,4620,D,DevOps,Shell Scripting,20
+Q00101,"What is the output of the following Bash command?
+echo $((38 - 52))",-14,-13,-12,-11,A,DevOps,Shell Scripting,17
+Q00102,"What is the output of the following Bash command?
+echo $((25 * 10))",253,186,250,304,C,DevOps,Shell Scripting,30
+Q00103,"What is the output of the following Bash command?
+echo $((47 - 84))",-34,-36,-37,-35,C,DevOps,Shell Scripting,31
+Q00104,Which Linux command transfers files over the network using the SSH protocol?,curl only,rsync only,ftp,scp,D,DevOps,Linux Commands,26
+Q00105,"What does the following cron expression mean?
+45 5 * * *",Runs once every day at 20:45,Runs once every day at 05:45,Runs once every day at 03:45,Runs once every day at 08:45,B,DevOps,CI/CD,48
+Q00106,"What is the output of the following Bash command?
+echo $((62 * 34))",2108,2059,1950,1747,A,DevOps,Shell Scripting,22
+Q00107,"What is the output of the following Bash command?
+echo $((91 * 21))",1677,1643,1911,1634,C,DevOps,Shell Scripting,20
+Q00108,"What is the output of the following Bash command?
+echo $((12 + 89))",122,105,101,114,C,DevOps,Shell Scripting,19
+Q00109,Which command removes a stopped Docker container?,docker rm,docker rmi,docker stop,docker prune,A,DevOps,Docker,18
+Q00110,Which Kubernetes object manages external HTTP/HTTPS access and routing to services?,Ingress,ConfigMap,DaemonSet,Service,A,DevOps,Kubernetes,52
+Q00111,"What is the output of the following Bash command?
+echo $((44 + 13))",45,40,49,57,D,DevOps,Shell Scripting,29
+Q00112,"What is the output of the following Bash command?
+echo $((59 - 40))",10,19,11,14,B,DevOps,Shell Scripting,30
+Q00113,"What is the output of the following Bash command?
+echo $((48 + 25))",96,90,73,95,C,DevOps,Shell Scripting,33
+Q00114,"What does the following cron expression mean?
+15 9 * * *",Runs once every hour at minute 30,Runs once every day at 15:15,Runs once every day at 07:15,Runs once every day at 09:15,D,DevOps,CI/CD,36
+Q00115,"What is the output of the following Bash command?
+echo $((72 * 67))",5312,3663,4824,5917,C,DevOps,Shell Scripting,34
+Q00116,"What is the output of the following Bash command?
+echo $((76 + 90))",184,201,166,157,C,DevOps,Shell Scripting,30
+Q00117,"What does the following cron expression mean?
+45 17 * * *",Runs once every day at 17:45,Runs once every day at 09:45,Runs once every day at 23:45,Runs once every day at 13:45,A,DevOps,CI/CD,35
+Q00118,"What is the output of the following Bash command?
+echo $((22 * 39))",645,858,979,862,B,DevOps,Shell Scripting,26
+Q00119,"What is the output of the following Bash command?
+echo $((48 - 63))",-12,-15,-14,-13,B,DevOps,Shell Scripting,24
+Q00120,"What is the output of the following Bash command?
+echo $((81 - 28))",70,52,53,36,C,DevOps,Shell Scripting,24
+Q00121,"What does the following cron expression mean?
+45 1 * * *",Runs once every day at 06:45,Runs once every day at 20:45,Runs once every day at 01:45,Runs once every day at 10:45,C,DevOps,CI/CD,38
+Q00122,"What is the output of the following Bash command?
+echo $((73 + 49))",138,122,137,94,B,DevOps,Shell Scripting,31
+Q00123,"What is the output of the following Bash command?
+echo $((42 - 56))",-12,-14,-13,-11,B,DevOps,Shell Scripting,29
+Q00124,"What is the output of the following Bash command?
+echo $((87 - 53))",37,34,27,42,B,DevOps,Shell Scripting,34
+Q00125,"What is the output of the following Bash command?
+echo $((92 * 50))",5538,4600,5601,4553,B,DevOps,Shell Scripting,18
+Q00126,"What does the following cron expression mean?
+15 15 * * *",Runs once every day at 10:15,Runs once every minute,Runs once every week on Sunday,Runs once every day at 15:15,D,DevOps,CI/CD,57
+Q00127,"What is the output of the following Bash command?
+echo $((73 + 30))",88,76,89,103,D,DevOps,Shell Scripting,19
+Q00128,"What is the output of the following Bash command?
+echo $((48 * 51))",2500,1920,2760,2448,D,DevOps,Shell Scripting,29
+Q00129,"What is the output of the following Bash command?
+echo $((62 * 78))",4930,3829,4970,4836,D,DevOps,Shell Scripting,33
+Q00130,"What is the output of the following Bash command?
+echo $((92 * 96))",8832,8235,7288,8065,A,DevOps,Shell Scripting,26
+Q00131,"What is the output of the following Bash command?
+echo $((96 * 60))",5175,4940,4620,5760,D,DevOps,Shell Scripting,22
+Q00132,"What is the output of the following Bash command?
+echo $((25 * 5))",125,119,137,113,A,DevOps,Shell Scripting,16
+Q00133,"What is the output of the following Bash command?
+echo $((5 * 10))",36,50,47,49,B,DevOps,Shell Scripting,24
+Q00134,"What is the output of the following Bash command?
+echo $((64 * 45))",2885,2599,2880,3339,C,DevOps,Shell Scripting,20
+Q00135,Which Docker command lists currently running containers?,docker list,docker ls,docker ps,docker images,C,DevOps,Docker,23
+Q00136,"What is the output of the following Bash command?
+echo $((46 * 29))",1334,1553,1657,1538,A,DevOps,Shell Scripting,35
+Q00137,"What is the output of the following Bash command?
+echo $((72 * 1))",72,66,90,82,A,DevOps,Shell Scripting,29
+Q00138,"What is the output of the following Bash command?
+echo $((6 - 37))",-30,-29,-31,-28,C,DevOps,Shell Scripting,30
+Q00139,"What is the output of the following Bash command?
+echo $((46 - 27))",11,17,19,16,C,DevOps,Shell Scripting,30
+Q00140,"What is the output of the following Bash command?
+echo $((16 + 6))",22,16,18,15,A,DevOps,Shell Scripting,20
+Q00141,"What does the following cron expression mean?
+15 2 * * *",Runs once every day at 14:15,Runs once every day at 20:15,Runs once every hour at minute 30,Runs once every day at 02:15,D,DevOps,CI/CD,38
+Q00142,"What is the output of the following Bash command?
+echo $((1 - 90))",-86,-89,-87,-88,B,DevOps,Shell Scripting,22
+Q00143,"What is the output of the following Bash command?
+echo $((79 - 55))",14,24,25,33,B,DevOps,Shell Scripting,20
+Q00144,"What is the output of the following Bash command?
+echo $((1 - 42))",-39,-38,-41,-40,C,DevOps,Shell Scripting,22
+Q00145,"What is the output of the following Bash command?
+echo $((93 - 25))",49,86,79,68,D,DevOps,Shell Scripting,18
+Q00146,"What is the output of the following Bash command?
+echo $((29 * 79))",2291,2668,2379,2811,A,DevOps,Shell Scripting,24
+Q00147,"What is the output of the following Bash command?
+echo $((35 * 35))",1172,1225,978,1046,B,DevOps,Shell Scripting,34
+Q00148,"What is the output of the following Bash command?
+echo $((96 * 31))",3246,3064,2976,3556,C,DevOps,Shell Scripting,28
+Q00149,"What is the output of the following Bash command?
+echo $((75 * 88))",6440,7156,6480,6600,D,DevOps,Shell Scripting,32
+Q00150,"What is the output of the following Bash command?
+echo $((5 * 59))",268,317,240,295,D,DevOps,Shell Scripting,16
+Q00151,"What is the output of the following Bash command?
+echo $((16 * 62))",857,875,1141,992,D,DevOps,Shell Scripting,26
+Q00152,"What is the output of the following Bash command?
+echo $((80 + 68))",139,187,148,179,C,DevOps,Shell Scripting,23
+Q00153,"What is the output of the following Bash command?
+echo $((82 * 57))",5699,4674,4035,4370,B,DevOps,Shell Scripting,24
+Q00154,"What is the output of the following Bash command?
+echo $((66 - 3))",67,63,64,74,B,DevOps,Shell Scripting,31
+Q00155,Which Linux command stream-edits text using pattern matching and substitution?,awk,cut,sed,grep,C,DevOps,Linux Commands,22
+Q00156,"What is the output of the following Bash command?
+echo $((65 + 43))",81,108,90,96,B,DevOps,Shell Scripting,21
+Q00157,Which Git command creates a copy of a remote repository on your local machine?,git copy,git fork,git clone,git pull,C,DevOps,Git Version Control,25
+Q00158,"What is the output of the following Bash command?
+echo $((60 + 60))",120,138,118,85,A,DevOps,Shell Scripting,15
+Q00159,Which Linux command is used to change file permissions?,chown,chattr,chgrp,chmod,D,DevOps,Linux Commands,14
+Q00160,Which Dockerfile instruction specifies the base image to build from?,CMD,RUN,FROM,COPY,C,DevOps,Docker,25
+Q00161,"What is the output of the following Bash command?
+echo $((35 - 24))",17,11,18,13,B,DevOps,Shell Scripting,32
+Q00162,"What is the output of the following Bash command?
+echo $((14 * 79))",1155,1106,1347,1101,B,DevOps,Shell Scripting,15
+Q00163,How many usable host IP addresses are available in a subnet with a /30 CIDR prefix?,2,1,0,3,A,DevOps,Networking,55
+Q00164,"What is the output of the following Bash command?
+echo $((98 - 45))",67,57,53,54,C,DevOps,Shell Scripting,28
+Q00165,"What is the output of the following Bash command?
+echo $((16 + 11))",19,25,27,21,C,DevOps,Shell Scripting,24
+Q00166,"What is the output of the following Bash command?
+echo $((47 - 81))",-33,-31,-34,-32,C,DevOps,Shell Scripting,20
+Q00167,"What is the output of the following Bash command?
+echo $((22 * 20))",440,481,461,468,A,DevOps,Shell Scripting,21
+Q00168,"What does the following cron expression mean?
+45 18 * * *",Runs once every day at 18:45,Runs once every day at 14:45,Runs once every hour at minute 0,Runs once every day at 16:45,A,DevOps,CI/CD,58
+Q00169,"What is the output of the following Bash command?
+echo $((57 - 51))",9,0,12,6,D,DevOps,Shell Scripting,18
+Q00170,"What is the output of the following Bash command?
+echo $((3 - 53))",-48,-47,-50,-49,C,DevOps,Shell Scripting,16
+Q00171,"What does the following cron expression mean?
+30 4 * * *",Runs once every hour at minute 45,Runs once every day at 04:30,Runs once every minute,Runs once every hour at minute 15,B,DevOps,CI/CD,36
+Q00172,"What is the output of the following Bash command?
+echo $((30 - 52))",-22,-20,-19,-21,A,DevOps,Shell Scripting,30
+Q00173,"What is the output of the following Bash command?
+echo $((68 + 84))",174,109,152,194,C,DevOps,Shell Scripting,22
+Q00174,What does HEAD refer to in Git?,A reference to the current commit/branch you have checked out,The remote repository URL,The very first commit in the repository,A configuration file,A,DevOps,Git Version Control,38
+Q00175,"What is the output of the following Bash command?
+echo $((100 - 12))",63,96,88,87,C,DevOps,Shell Scripting,15
+Q00176,"What is the output of the following Bash command?
+echo $((14 + 2))",16,20,13,18,A,DevOps,Shell Scripting,24
+Q00177,"What is the output of the following Bash command?
+echo $((16 - 44))",-28,-25,-26,-27,A,DevOps,Shell Scripting,30
+Q00178,"What is the output of the following Bash command?
+echo $((23 * 33))",759,767,680,851,A,DevOps,Shell Scripting,26
+Q00179,"What is the output of the following Bash command?
+echo $((18 - 10))",8,14,6,13,A,DevOps,Shell Scripting,35
+Q00180,"What is the output of the following Bash command?
+echo $((90 - 37))",53,70,50,38,A,DevOps,Shell Scripting,31
+Q00181,"What is the output of the following Bash command?
+echo $((95 + 81))",176,145,180,174,A,DevOps,Shell Scripting,25
+Q00182,"What is the output of the following Bash command?
+echo $((5 * 47))",184,277,235,216,C,DevOps,Shell Scripting,31
+Q00183,Which Docker command lists all locally available images?,docker images,docker list,docker containers,docker ps,A,DevOps,Docker,22
+Q00184,"What does the following cron expression mean?
+0 14 * * *",Runs once every day at 12:00,Runs once every day at 14:00,Runs once every day at 13:00,Runs once every hour at minute 30,B,DevOps,CI/CD,48
+Q00185,"What is the output of the following Bash command?
+echo $((45 * 71))",3044,3679,3195,3641,C,DevOps,Shell Scripting,35
+Q00186,"What is the output of the following Bash command?
+echo $((47 - 32))",13,15,12,11,B,DevOps,Shell Scripting,15
+Q00187,"What is the output of the following Bash command?
+echo $((22 + 48))",56,65,70,92,C,DevOps,Shell Scripting,19
+Q00188,"What is the output of the following Bash command?
+echo $((62 - 13))",49,55,51,56,A,DevOps,Shell Scripting,15
+Q00189,"What is the output of the following Bash command?
+echo $((53 * 79))",4716,4567,4187,3659,C,DevOps,Shell Scripting,16
+Q00190,Which AWS service is used to create an isolated private network within AWS?,Amazon VPC,AWS IAM,Amazon EC2,Amazon S3,A,DevOps,Cloud Computing (AWS),29
+Q00191,"What is the output of the following Bash command?
+echo $((65 - 27))",28,29,48,38,D,DevOps,Shell Scripting,32
+Q00192,"What is the output of the following Bash command?
+echo $((82 * 20))",1640,1907,1374,1791,A,DevOps,Shell Scripting,28
+Q00193,"What is the output of the following Bash command?
+echo $((38 - 51))",-11,-13,-12,-10,B,DevOps,Shell Scripting,35
+Q00194,Which Linux command terminates a process given its process ID?,stop,end,halt,kill,D,DevOps,Linux Commands,13
+Q00195,"What is the output of the following Bash command?
+echo $((19 + 75))",94,92,81,107,A,DevOps,Shell Scripting,32
+Q00196,"What is the output of the following Bash command?
+echo $((99 + 4))",104,82,103,133,C,DevOps,Shell Scripting,26
+Q00197,"What is the output of the following Bash command?
+echo $((74 * 81))",5994,7325,4714,5046,A,DevOps,Shell Scripting,18
+Q00198,"What is the output of the following Bash command?
+echo $((86 * 60))",5907,4558,4108,5160,D,DevOps,Shell Scripting,21
+Q00199,"What is the output of the following Bash command?
+echo $((68 - 32))",37,45,36,31,C,DevOps,Shell Scripting,27
+Q00200,"What is the output of the following Bash command?
+echo $((18 - 18))",5,2,0,3,C,DevOps,Shell Scripting,20
+Q00201,How many usable host IP addresses are available in a subnet with a /25 CIDR prefix?,141,97,123,126,D,DevOps,Networking,61
+Q00202,"What is the output of the following Bash command?
+echo $((2 * 86))",140,188,172,159,C,DevOps,Shell Scripting,29
+Q00203,"What is the output of the following Bash command?
+echo $((18 - 61))",-43,-41,-42,-40,A,DevOps,Shell Scripting,33
+Q00204,What is the purpose of NAT (Network Address Translation)?,Load balancing traffic,Encrypting network traffic,Resolving domain names,Allowing multiple devices on a private network to share a single public IP address,D,DevOps,Networking,33
+Q00205,Which Linux command compresses or archives files into a tarball?,gzip only,compress,tar,zip only,C,DevOps,Linux Commands,27
+Q00206,"Which Git command re-applies commits on top of another base branch, producing a linear history?",git rebase,git reset,git revert,git merge,A,DevOps,Git Version Control,16
+Q00207,"What is the output of the following Bash command?
+echo $((73 + 63))",166,136,97,172,B,DevOps,Shell Scripting,17
+Q00208,"What is the output of the following Bash command?
+echo $((9 * 96))",864,889,709,804,A,DevOps,Shell Scripting,22
+Q00209,"What is the output of the following Bash command?
+echo $((62 + 85))",174,114,147,144,C,DevOps,Shell Scripting,25
+Q00210,How many usable host IP addresses are available in a subnet with a /28 CIDR prefix?,14,21,17,7,A,DevOps,Networking,62
+Q00211,"What does the following cron expression mean?
+0 * * * *",Runs once every day at 01:00,Runs once every hour at minute 45,Runs once every hour at minute 0,Runs once every day at 08:00,C,DevOps,CI/CD,59
+Q00212,"What is the output of the following Bash command?
+echo $((54 - 97))",-40,-42,-41,-43,D,DevOps,Shell Scripting,27
+Q00213,"What is the output of the following Bash command?
+echo $((64 - 60))",6,2,4,7,C,DevOps,Shell Scripting,32
+Q00214,"What is the output of the following Bash command?
+echo $((50 - 89))",-39,-37,-36,-38,A,DevOps,Shell Scripting,34
+Q00215,"What is the output of the following Bash command?
+echo $((2 + 21))",13,32,26,23,D,DevOps,Shell Scripting,33
+Q00216,"What is the output of the following Bash command?
+echo $((56 - 81))",-24,-23,-25,-22,C,DevOps,Shell Scripting,24
+Q00217,"What does the following cron expression mean?
+15 11 * * *",Runs once every day at 11:15,Runs once every day at 01:15,Runs once every day at 04:15,Runs once every day at 14:15,A,DevOps,CI/CD,57
+Q00218,"What is the output of the following Bash command?
+echo $((55 + 61))",116,117,112,130,A,DevOps,Shell Scripting,26
+Q00219,"What is the output of the following Bash command?
+echo $((100 * 69))",6692,6900,6043,6031,B,DevOps,Shell Scripting,35
+Q00220,"What is the output of the following Bash command?
+echo $((56 - 55))",5,3,2,1,D,DevOps,Shell Scripting,21
+Q00221,"What is the output of the following Bash command?
+echo $((15 * 19))",320,285,218,287,B,DevOps,Shell Scripting,31
+Q00222,"What does the following cron expression mean?
+15 3 * * *",Runs once every day at 05:15,Runs once every hour at minute 30,Runs once every day at 03:15,Runs once every day at 10:15,C,DevOps,CI/CD,60
+Q00223,"What is the output of the following Bash command?
+echo $((39 + 26))",83,65,56,63,B,DevOps,Shell Scripting,30
+Q00224,"What is the output of the following Bash command?
+echo $((31 + 93))",100,149,124,132,C,DevOps,Shell Scripting,19
+Q00225,"What is the output of the following Bash script?
+for i in $(seq 1 7); do echo $i; done | wc -l",5,6,7,4,C,DevOps,Shell Scripting,21
+Q00226,What is a 'blue-green deployment' strategy?,Deploying only to blue-themed servers,A database backup strategy,Running two identical production environments and switching traffic between them to enable zero-downtime releases,A method for color-coding logs,C,DevOps,CI/CD,43
+Q00227,"What is the output of the following Bash command?
+echo $((68 - 89))",-21,-19,-20,-18,A,DevOps,Shell Scripting,23
+Q00228,"What is the output of the following Bash command?
+echo $((79 + 6))",93,87,64,85,D,DevOps,Shell Scripting,23
+Q00229,"What is the output of the following Bash command?
+echo $((21 + 35))",50,56,43,39,B,DevOps,Shell Scripting,15
+Q00230,"What does the following cron expression mean?
+45 19 * * *",Runs once every day at 16:45,Runs once every day at 09:45,Runs once every day at 19:45,Runs once every day at 05:45,C,DevOps,CI/CD,40
+Q00231,"What is the output of the following Bash command?
+echo $((87 - 91))",-4,1,0,2,A,DevOps,Shell Scripting,35
+Q00232,"What is the output of the following Bash command?
+echo $((99 + 78))",176,177,136,196,B,DevOps,Shell Scripting,26
+Q00233,"What is the output of the following Bash command?
+echo $((19 + 70))",89,111,100,96,A,DevOps,Shell Scripting,27
+Q00234,"What is the output of the following Bash command?
+echo $((17 - 38))",-18,-19,-20,-21,D,DevOps,Shell Scripting,32
+Q00235,"What is the output of the following Bash command?
+echo $((5 * 83))",367,334,415,491,C,DevOps,Shell Scripting,26
+Q00236,Which AWS service provides scalable DNS and domain registration?,Amazon VPC,AWS IAM,Amazon CloudFront,Amazon Route 53,D,DevOps,Cloud Computing (AWS),29
+Q00237,"What is the output of the following Bash command?
+echo $((10 * 68))",661,602,680,729,C,DevOps,Shell Scripting,35
+Q00238,"What is the output of the following Bash command?
+echo $((71 - 92))",-21,-18,-19,-20,A,DevOps,Shell Scripting,23
+Q00239,"What does the following cron expression mean?
+30 13 * * *",Runs once every day at 14:30,Runs once every hour at minute 15,Runs once every day at 13:30,Runs once every day at 04:30,C,DevOps,CI/CD,58
+Q00240,"What is the output of the following Bash command?
+echo $((75 + 53))",151,148,157,128,D,DevOps,Shell Scripting,34
+Q00241,"What is the output of the following Bash command?
+echo $((14 + 78))",92,109,82,77,A,DevOps,Shell Scripting,28
+Q00242,"What is the output of the following Bash command?
+echo $((88 * 38))",2694,3467,3344,2632,C,DevOps,Shell Scripting,34
+Q00243,"What is the output of the following Bash command?
+echo $((70 + 22))",92,104,87,65,A,DevOps,Shell Scripting,28
+Q00244,"What is the output of the following Bash command?
+echo $((99 - 62))",26,49,37,41,C,DevOps,Shell Scripting,15
+Q00245,"What is the output of the following Bash command?
+echo $((7 * 13))",72,104,91,87,C,DevOps,Shell Scripting,16
+Q00246,"What is the output of the following Bash command?
+echo $((14 * 5))",78,50,56,70,D,DevOps,Shell Scripting,26
+Q00247,"What is the output of the following Bash command?
+echo $((11 + 7))",12,18,13,17,B,DevOps,Shell Scripting,29
+Q00248,"What is the output of the following Bash command?
+echo $((62 + 34))",79,99,108,96,D,DevOps,Shell Scripting,24
+Q00249,"Which AWS service is used for monitoring resources and applications, including metrics and alarms?",AWS CloudTrail,AWS Trusted Advisor,AWS Config,Amazon CloudWatch,D,DevOps,Cloud Computing (AWS),34
+Q00250,"What is the output of the following Bash command?
+echo $((65 * 86))",6821,5853,5590,6625,C,DevOps,Shell Scripting,26
+Q00251,"What is the output of the following Bash command?
+echo $((72 - 20))",68,62,70,52,D,DevOps,Shell Scripting,33
+Q00252,"What is the output of the following Bash command?
+echo $((23 - 95))",-72,-70,-69,-71,A,DevOps,Shell Scripting,31
+Q00253,"What is the output of the following Bash command?
+echo $((31 * 81))",2708,2455,2015,2511,D,DevOps,Shell Scripting,34
+Q00254,"What is the output of the following Bash command?
+echo $((3 + 33))",24,40,44,36,D,DevOps,Shell Scripting,19
+Q00255,"What does the following cron expression mean?
+45 * * * *",Runs once every day at 06:45,Runs once every hour at minute 45,Runs once every day at 05:45,Runs once every day at 16:45,B,DevOps,CI/CD,57
+Q00256,"What is the output of the following Bash command?
+echo $((78 + 12))",76,110,90,84,C,DevOps,Shell Scripting,22
+Q00257,"What is the output of the following Bash command?
+echo $((21 * 90))",1967,2215,1890,1742,C,DevOps,Shell Scripting,19
+Q00258,"What is the output of the following Bash command?
+echo $((33 - 71))",-37,-38,-35,-36,B,DevOps,Shell Scripting,26
+Q00259,"What is the output of the following Bash command?
+echo $((58 * 74))",4292,5160,4836,3919,A,DevOps,Shell Scripting,34
+Q00260,"What does the following cron expression mean?
+15 20 * * *",Runs once every day at 21:15,Runs once every day at 20:15,Runs once every day at 07:15,Runs once every day at 03:15,B,DevOps,CI/CD,45
+Q00261,"What is the output of the following Bash command?
+echo $((74 - 26))",34,57,48,46,C,DevOps,Shell Scripting,22
+Q00262,"What is the output of the following Bash command?
+echo $((46 - 90))",-41,-44,-42,-43,B,DevOps,Shell Scripting,31
+Q00263,"What is the output of the following Bash command?
+echo $((90 + 60))",157,125,149,150,D,DevOps,Shell Scripting,33
+Q00264,"What is the output of the following Bash command?
+echo $((18 * 57))",1224,1254,1081,1026,D,DevOps,Shell Scripting,27
+Q00265,"What is the output of the following Bash command?
+echo $((43 + 85))",144,103,158,128,D,DevOps,Shell Scripting,19
+Q00266,"What is the output of the following Bash command?
+echo $((72 + 99))",199,194,171,152,C,DevOps,Shell Scripting,31
+Q00267,"What does the following cron expression mean?
+0 18 * * *",Runs once every day at 02:00,Runs once every day at 18:00,Runs once every day at 20:00,Runs once every day at 13:00,B,DevOps,CI/CD,51
+Q00268,"What is the output of the following Bash command?
+echo $((97 * 42))",3225,4074,3084,3399,B,DevOps,Shell Scripting,34
+Q00269,"What is the output of the following Bash command?
+echo $((11 + 90))",126,103,128,101,D,DevOps,Shell Scripting,27
+Q00270,"What is the output of the following Bash command?
+echo $((13 - 69))",-53,-54,-55,-56,D,DevOps,Shell Scripting,20
+Q00271,"What is the output of the following Bash command?
+echo $((7 * 10))",53,70,84,88,B,DevOps,Shell Scripting,27
+Q00272,"What is the output of the following Bash command?
+echo $((60 - 87))",-27,-26,-25,-24,A,DevOps,Shell Scripting,28
+Q00273,What is the difference between a liveness probe and a readiness probe?,"Readiness probes restart containers, liveness probes do not","A liveness probe checks network only, readiness checks disk only",They are identical in function,"A liveness probe checks if a container should be restarted, while a readiness probe checks if it can receive traffic",D,DevOps,Kubernetes,59
+Q00274,What is the default port number used by MongoDB?,6379,3306,5432,27017,D,DevOps,Networking,23
+Q00275,"What is the output of the following Bash command?
+echo $((97 - 44))",53,64,66,56,A,DevOps,Shell Scripting,15
+Q00276,"What is the output of the following Bash command?
+echo $((66 + 5))",71,65,63,93,A,DevOps,Shell Scripting,26
+Q00277,"What is the output of the following Bash command?
+echo $((59 - 24))",28,29,45,35,D,DevOps,Shell Scripting,24
+Q00278,"What is the output of the following Bash command?
+echo $((30 + 60))",86,98,90,113,C,DevOps,Shell Scripting,17
+Q00279,"What is the output of the following Bash command?
+echo $((82 * 38))",2675,2427,3761,3116,D,DevOps,Shell Scripting,20
+Q00280,"What is the output of the following Bash command?
+echo $((57 * 38))",2166,2370,1762,1737,A,DevOps,Shell Scripting,15
+Q00281,"What is the output of the following Bash command?
+echo $((30 * 20))",666,597,600,660,C,DevOps,Shell Scripting,35
+Q00282,"What is the output of the following Bash command?
+echo $((19 - 96))",-76,-75,-74,-77,D,DevOps,Shell Scripting,30
+Q00283,"What is the output of the following Bash command?
+echo $((5 * 18))",90,112,69,84,A,DevOps,Shell Scripting,25
+Q00284,"What does the following cron expression mean?
+30 3 * * *",Runs once every day at 16:30,Runs once every day at 22:30,Runs once every day at 03:30,Runs once every day at 20:30,C,DevOps,CI/CD,39
+Q00285,"What is the output of the following Bash command?
+echo $((58 + 10))",68,76,64,88,A,DevOps,Shell Scripting,35
+Q00286,"What is the output of the following Bash command?
+echo $((1 + 92))",93,80,115,92,A,DevOps,Shell Scripting,15
+Q00287,"What is the output of the following Bash command?
+echo $((73 * 63))",3899,5028,5115,4599,D,DevOps,Shell Scripting,23
+Q00288,Which AWS service lets you run code without provisioning or managing servers?,Amazon RDS,AWS Lambda,Amazon S3,Amazon EC2,B,DevOps,Cloud Computing (AWS),45
+Q00289,"What is the output of the following Bash command?
+echo $((22 * 94))",2068,2496,1682,2491,A,DevOps,Shell Scripting,22
+Q00290,"What is the output of the following Bash command?
+echo $((9 * 89))",639,801,983,877,B,DevOps,Shell Scripting,30
+Q00291,"What is the output of the following Bash command?
+echo $((99 + 71))",135,170,213,184,B,DevOps,Shell Scripting,28
+Q00292,"What is the output of the following Bash command?
+echo $((91 + 48))",118,139,134,106,B,DevOps,Shell Scripting,21
+Q00293,"What is the output of the following Bash command?
+echo $((64 - 74))",-8,-9,-7,-10,D,DevOps,Shell Scripting,16
+Q00294,What is the purpose of a load balancer in a network architecture?,Encrypting all network traffic,Distributing incoming traffic across multiple servers to improve availability and performance,Assigning private IP addresses,Translating domain names to IPs,B,DevOps,Networking,36
+Q00295,Which Linux command lists currently running processes (a one-time snapshot)?,ps,htop,watch,top,A,DevOps,Linux Commands,12
+Q00296,"What does the following cron expression mean?
+45 7 * * *",Runs once every day at 23:45,Runs once every day at 07:45,Runs once every day at 02:45,Runs once every minute,B,DevOps,CI/CD,44
+Q00297,"What is the output of the following Bash command?
+echo $((98 + 7))",98,133,122,105,D,DevOps,Shell Scripting,19
+Q00298,"What does the following cron expression mean?
+15 17 * * *",Runs once every day at 13:15,Runs once every day at 17:15,Runs once every day at 00:15,Runs once every day at 12:15,B,DevOps,CI/CD,39
+Q00299,"What is the output of the following Bash command?
+echo $((9 * 16))",144,168,105,135,A,DevOps,Shell Scripting,17
+Q00300,"What is the output of the following Bash command?
+echo $((43 - 30))",5,6,9,13,D,DevOps,Shell Scripting,32
+Q00301,"What does the following cron expression mean?
+45 3 * * *",Runs once every day at 03:45,Runs once every day at 12:45,Runs once every day at 10:45,Runs once every day at 01:45,A,DevOps,CI/CD,51
+Q00302,"What does the following cron expression mean?
+15 19 * * *",Runs once every day at 19:15,Runs once every day at 21:15,Runs once every day at 12:15,Runs once every day at 02:15,A,DevOps,CI/CD,36
+Q00303,"What is the output of the following Bash command?
+echo $((40 * 59))",2360,2532,2470,2270,A,DevOps,Shell Scripting,19
+Q00304,"What is the output of the following Bash command?
+echo $((91 * 100))",7976,7128,9100,10787,C,DevOps,Shell Scripting,34
+Q00305,"What is the output of the following Bash command?
+echo $((81 - 31))",43,50,61,64,B,DevOps,Shell Scripting,22
+Q00306,"What is the output of the following Bash command?
+echo $((87 - 2))",103,85,97,95,B,DevOps,Shell Scripting,22
+Q00307,"What is the output of the following Bash command?
+echo $((75 + 75))",181,150,192,126,B,DevOps,Shell Scripting,35
+Q00308,"What is the output of the following Bash command?
+echo $((35 + 1))",22,48,36,23,C,DevOps,Shell Scripting,19
+Q00309,"What is the output of the following Bash command?
+echo $((27 - 59))",-30,-31,-29,-32,D,DevOps,Shell Scripting,15
+Q00310,"What is the output of the following Bash command?
+echo $((45 + 52))",97,73,107,80,A,DevOps,Shell Scripting,22
+Q00311,"What is the output of the following Bash command?
+echo $((60 * 69))",4900,4012,4140,3727,C,DevOps,Shell Scripting,22
+Q00312,"What is the output of the following Bash command?
+echo $((7 - 36))",-27,-29,-26,-28,B,DevOps,Shell Scripting,33
+Q00313,"What is the output of the following Bash command?
+echo $((2 - 58))",-55,-54,-53,-56,D,DevOps,Shell Scripting,27
+Q00314,"What is the output of the following Bash command?
+echo $((15 - 11))",6,10,7,4,D,DevOps,Shell Scripting,15
+Q00315,"What is the output of the following Bash command?
+echo $((27 + 21))",48,51,41,53,A,DevOps,Shell Scripting,19
+Q00316,"What is the output of the following Bash command?
+echo $((57 * 93))",5884,6114,6423,5301,D,DevOps,Shell Scripting,31
+Q00317,"What is the output of the following Bash command?
+echo $((64 + 7))",82,71,77,69,B,DevOps,Shell Scripting,18
+Q00318,Which Linux command displays disk space usage for file systems?,df,mount,du,free,A,DevOps,Linux Commands,30
+Q00319,"What is the output of the following Bash command?
+echo $((63 - 64))",3,2,-1,1,C,DevOps,Shell Scripting,17
+Q00320,Which Linux command transfers data from or to a server using various protocols like HTTP/FTP?,tar,grep,awk,curl,D,DevOps,Linux Commands,17
+Q00321,"What is the output of the following Bash command?
+echo $((49 * 85))",3473,4507,4268,4165,D,DevOps,Shell Scripting,20
+Q00322,"What is the output of the following Bash command?
+echo $((84 - 68))",16,20,18,11,A,DevOps,Shell Scripting,32
+Q00323,"What is the output of the following Bash command?
+echo $((56 * 29))",1803,1301,1523,1624,D,DevOps,Shell Scripting,27
+Q00324,"What does the following cron expression mean?
+15 0 * * *",Runs once every day at 02:15,Runs once every day at 12:15,Runs once every hour at minute 45,Runs once every day at 00:15,D,DevOps,CI/CD,58
+Q00325,Which AWS service provides persistent block-level storage volumes for EC2 instances?,Amazon S3,Amazon EBS (Elastic Block Store),Amazon EFS,Amazon Glacier,B,DevOps,Cloud Computing (AWS),46
+Q00326,"What is the output of the following Bash command?
+echo $((30 - 5))",31,25,18,30,B,DevOps,Shell Scripting,34
+Q00327,"What is the output of the following Bash command?
+echo $((82 - 76))",3,8,6,2,C,DevOps,Shell Scripting,21
+Q00328,How many usable host IP addresses are available in a subnet with a /21 CIDR prefix?,"1,451","2,046","2,220","2,139",B,DevOps,Networking,47
+Q00329,"What is the output of the following Bash command?
+echo $((58 * 5))",361,290,240,301,B,DevOps,Shell Scripting,16
+Q00330,"What is the output of the following Bash command?
+echo $((55 - 29))",25,26,17,35,B,DevOps,Shell Scripting,17
+Q00331,"What is the output of the following Bash command?
+echo $((92 * 36))",4090,3312,3180,3233,B,DevOps,Shell Scripting,34
+Q00332,"What is the output of the following Bash command?
+echo $((8 - 56))",-48,-45,-47,-46,A,DevOps,Shell Scripting,26
+Q00333,"What is the output of the following Bash command?
+echo $((48 + 93))",137,154,134,141,D,DevOps,Shell Scripting,27
+Q00334,"What is the output of the following Bash command?
+echo $((88 - 97))",-6,-7,-8,-9,D,DevOps,Shell Scripting,17
+Q00335,"What is the output of the following Bash command?
+echo $((42 * 69))",2820,2705,2898,2872,C,DevOps,Shell Scripting,33
+Q00336,"What is the output of the following Bash command?
+echo $((66 + 78))",168,160,112,144,D,DevOps,Shell Scripting,26
+Q00337,What is the default port number used by HTTPS?,80,443,21,25,B,DevOps,Networking,31
+Q00338,"What is the output of the following Bash command?
+echo $((4 * 29))",148,116,139,96,B,DevOps,Shell Scripting,21
+Q00339,"What does the following cron expression mean?
+0 9 * * *",Runs once every day at 22:00,Runs once every day at 09:00,Runs once every day at 00:00,Runs once every day at 06:00,B,DevOps,CI/CD,51
+Q00340,"What is the output of the following Bash command?
+echo $((57 + 19))",76,70,65,61,A,DevOps,Shell Scripting,20
+Q00341,"What is the output of the following Bash command?
+echo $((96 + 60))",131,141,156,172,C,DevOps,Shell Scripting,32
+Q00342,Which Git command downloads remote changes without merging them into the current branch?,git fetch,git push,git checkout,git pull,A,DevOps,Git Version Control,32
+Q00343,"What is the output of the following Bash command?
+echo $((96 - 82))",17,14,20,10,B,DevOps,Shell Scripting,24
+Q00344,"What is the output of the following Bash command?
+echo $((15 - 69))",-51,-54,-53,-52,B,DevOps,Shell Scripting,29
+Q00345,"What is the output of the following Bash command?
+echo $((26 - 80))",-52,-53,-54,-51,C,DevOps,Shell Scripting,35
+Q00346,"What is the output of the following Bash command?
+echo $((91 + 65))",139,195,156,138,C,DevOps,Shell Scripting,34
+Q00347,"What is the output of the following Bash command?
+echo $((84 - 39))",42,39,60,45,D,DevOps,Shell Scripting,31
+Q00348,"What is the output of the following Bash command?
+echo $((9 + 2))",11,5,17,14,A,DevOps,Shell Scripting,34
+Q00349,"What is the output of the following Bash command?
+echo $((71 + 78))",160,149,188,156,B,DevOps,Shell Scripting,33
+Q00350,"What is the output of the following Bash command?
+echo $((19 * 18))",348,432,342,266,C,DevOps,Shell Scripting,29
+Q00351,"What is the output of the following Bash command?
+echo $((27 * 80))",1808,2160,2497,2208,B,DevOps,Shell Scripting,30
+Q00352,"What is the output of the following Bash command?
+echo $((58 + 44))",102,118,131,89,A,DevOps,Shell Scripting,27
+Q00353,"What is the output of the following Bash command?
+echo $((90 + 29))",119,99,137,124,A,DevOps,Shell Scripting,30
+Q00354,"What is the output of the following Bash command?
+echo $((100 - 90))",16,10,12,15,B,DevOps,Shell Scripting,30
+Q00355,"What is the output of the following Bash command?
+echo $((90 + 47))",137,134,157,135,A,DevOps,Shell Scripting,24
+Q00356,"What is the output of the following Bash command?
+echo $((32 + 51))",85,83,97,60,B,DevOps,Shell Scripting,30
+Q00357,"What is the output of the following Bash command?
+echo $((25 - 65))",-40,-38,-39,-37,A,DevOps,Shell Scripting,22
+Q00358,"What is the output of the following Bash command?
+echo $((66 - 24))",42,50,52,45,A,DevOps,Shell Scripting,29
+Q00359,"What is the output of the following Bash command?
+echo $((96 * 9))",938,864,921,716,B,DevOps,Shell Scripting,17
+Q00360,Which Linux command searches for a text pattern within files?,grep,find,awk,sed,A,DevOps,Linux Commands,14
+Q00361,"What is the output of the following Bash command?
+echo $((76 - 83))",-4,-5,-7,-6,C,DevOps,Shell Scripting,32
+Q00362,"What is the output of the following Bash command?
+echo $((51 - 91))",-37,-40,-38,-39,B,DevOps,Shell Scripting,24
+Q00363,"What is the output of the following Bash command?
+echo $((52 - 20))",43,32,22,40,B,DevOps,Shell Scripting,24
+Q00364,"What is the output of the following Bash command?
+echo $((15 + 70))",59,81,85,70,C,DevOps,Shell Scripting,35
+Q00365,What is the default port number used by MySQL?,5432,27017,3306,6379,C,DevOps,Networking,37
+Q00366,"What is the output of the following Bash command?
+echo $((3 - 11))",-6,-8,-5,-7,B,DevOps,Shell Scripting,26
+Q00367,"What is the output of the following Bash command?
+echo $((56 + 49))",134,123,110,105,D,DevOps,Shell Scripting,16
+Q00368,"What is the output of the following Bash command?
+echo $((84 + 47))",131,140,134,135,A,DevOps,Shell Scripting,18
+Q00369,Which Docker command is used to build an image from a Dockerfile?,docker compose,docker build,docker create,docker run,B,DevOps,Docker,40
+Q00370,What is the smallest deployable unit in Kubernetes?,Service,Node,Namespace,Pod,D,DevOps,Kubernetes,56
+Q00371,"What is the output of the following Bash command?
+echo $((55 * 77))",4235,4445,3649,3293,A,DevOps,Shell Scripting,15
+Q00372,"What is the output of the following Bash command?
+echo $((46 - 87))",-40,-39,-38,-41,D,DevOps,Shell Scripting,19
+Q00373,What is the purpose of a reverse proxy?,Blocking all outgoing traffic,Forwarding client requests to backend servers while hiding their details from clients,Assigning DNS records,Compressing database queries,B,DevOps,Networking,15
+Q00374,"What does the following cron expression mean?
+15 14 * * *",Runs once every day at 15:15,Runs once every hour at minute 0,Runs once every day at 14:15,Runs once every day at 05:15,C,DevOps,CI/CD,58
+Q00375,"What is the output of the following Bash command?
+echo $((79 * 94))",7426,6678,8029,6904,A,DevOps,Shell Scripting,18
+Q00376,"What is the output of the following Bash command?
+echo $((9 * 79))",769,711,785,881,B,DevOps,Shell Scripting,32
+Q00377,"What is the output of the following Bash command?
+echo $((53 - 91))",-36,-38,-37,-35,B,DevOps,Shell Scripting,21
+Q00378,"What does the following cron expression mean?
+0 16 * * *",Runs once every day at 03:00,Runs once every day at 20:00,Runs once every day at 05:00,Runs once every day at 16:00,D,DevOps,CI/CD,43
+Q00379,"What is the output of the following Bash command?
+echo $((80 + 48))",108,136,119,128,D,DevOps,Shell Scripting,24
+Q00380,"What is the output of the following Bash command?
+echo $((76 * 58))",4261,4408,3528,4877,B,DevOps,Shell Scripting,27
+Q00381,"What is the output of the following Bash command?
+echo $((39 - 60))",-19,-18,-21,-20,C,DevOps,Shell Scripting,25
+Q00382,"What is the output of the following Bash command?
+echo $((23 * 3))",71,69,79,77,B,DevOps,Shell Scripting,35
+Q00383,"What does the following cron expression mean?
+15 * * * *",Runs once every day at 16:15,Runs once every hour at minute 0,Runs once every hour at minute 45,Runs once every hour at minute 15,D,DevOps,CI/CD,49
+Q00384,"What is the output of the following Bash command?
+echo $((77 + 22))",106,85,115,99,D,DevOps,Shell Scripting,27
+Q00385,"What is the output of the following Bash command?
+echo $((5 * 89))",425,479,476,445,D,DevOps,Shell Scripting,20
+Q00386,"What is the output of the following Bash command?
+echo $((32 + 4))",50,36,49,29,B,DevOps,Shell Scripting,19
+Q00387,"What is the output of the following Bash command?
+echo $((35 + 37))",77,72,74,85,B,DevOps,Shell Scripting,18
+Q00388,"What is the output of the following Bash command?
+echo $((7 * 21))",147,183,167,141,A,DevOps,Shell Scripting,35
+Q00389,"What is the output of the following Bash command?
+echo $((10 * 48))",503,480,467,398,B,DevOps,Shell Scripting,15
+Q00390,"What is the output of the following Bash command?
+echo $((29 * 97))",2813,2316,3074,2163,A,DevOps,Shell Scripting,23
+Q00391,"What is the output of the following Bash script?
+for i in $(seq 1 9); do echo $i; done | wc -l",8,12,9,6,C,DevOps,Shell Scripting,32
+Q00392,"What is the output of the following Bash command?
+echo $((23 * 72))",1604,1600,1274,1656,D,DevOps,Shell Scripting,26
+Q00393,"What is the output of the following Bash command?
+echo $((40 + 56))",82,69,94,96,D,DevOps,Shell Scripting,21
+Q00394,"What is the output of the following Bash command?
+echo $((96 + 71))",172,167,203,146,B,DevOps,Shell Scripting,22
+Q00395,"What is the output of the following Bash command?
+echo $((60 + 6))",56,66,65,74,B,DevOps,Shell Scripting,33
+Q00396,"What is the output of the following Bash command?
+echo $((77 * 63))",4127,5675,4851,5257,C,DevOps,Shell Scripting,32
+Q00397,"What is the output of the following Bash command?
+echo $((89 + 36))",106,92,125,154,C,DevOps,Shell Scripting,17
+Q00398,"What is the output of the following Bash command?
+echo $((42 - 28))",14,13,18,21,A,DevOps,Shell Scripting,35
+Q00399,"What is the output of the following Bash command?
+echo $((71 * 13))",923,873,900,864,A,DevOps,Shell Scripting,23
+Q00400,"What is the output of the following Bash command?
+echo $((81 * 90))",7290,8398,6758,7442,A,DevOps,Shell Scripting,16
+Q00401,"What is the output of the following Bash command?
+echo $((47 * 52))",2937,2919,2834,2444,D,DevOps,Shell Scripting,29
+Q00402,"What is the output of the following Bash command?
+echo $((94 + 75))",191,166,169,149,C,DevOps,Shell Scripting,31
+Q00403,"What does the following cron expression mean?
+45 14 * * *",Runs once every day at 19:45,Runs once every day at 16:45,Runs once every day at 03:45,Runs once every day at 14:45,D,DevOps,CI/CD,47
+Q00404,"What is the output of the following Bash command?
+echo $((68 * 12))",862,969,816,735,C,DevOps,Shell Scripting,29
+Q00405,"What is the output of the following Bash command?
+echo $((79 - 59))",20,13,15,25,A,DevOps,Shell Scripting,21
+Q00406,"What is the output of the following Bash command?
+echo $((66 - 31))",33,43,35,32,C,DevOps,Shell Scripting,34
+Q00407,"What does the following cron expression mean?
+30 8 * * *",Runs once every hour at minute 0,Runs once every day at 06:30,Runs once every day at 08:30,Runs once every day at 17:30,C,DevOps,CI/CD,48
+Q00408,"What is the output of the following Bash command?
+echo $((68 * 50))",4181,2960,3238,3400,D,DevOps,Shell Scripting,27
+Q00409,"What is the output of the following Bash command?
+echo $((37 + 65))",120,103,102,100,C,DevOps,Shell Scripting,17
+Q00410,"What is the output of the following Bash command?
+echo $((81 * 27))",2187,2387,2730,2366,A,DevOps,Shell Scripting,32
+Q00411,"What is the output of the following Bash command?
+echo $((27 * 19))",631,446,437,513,D,DevOps,Shell Scripting,35
+Q00412,"What is the output of the following Bash command?
+echo $((21 - 50))",-29,-28,-27,-26,A,DevOps,Shell Scripting,23
+Q00413,"What is the output of the following Bash command?
+echo $((51 * 97))",4976,4460,4947,5219,C,DevOps,Shell Scripting,16
+Q00414,"What is the output of the following Bash command?
+echo $((68 + 59))",127,120,128,145,A,DevOps,Shell Scripting,15
+Q00415,"What is the output of the following Bash command?
+echo $((15 * 63))",945,1099,1048,1129,A,DevOps,Shell Scripting,26
+Q00416,What is the difference between 'git reset' and 'git revert'?,"git reset moves the branch pointer (can rewrite history), while git revert creates a new commit that undoes changes (preserves history)",git revert deletes the repository,They are exactly the same command,git reset only works on remote branches,A,DevOps,Git Version Control,29
+Q00417,"What is the output of the following Bash command?
+echo $((33 * 89))",3465,3284,2526,2937,D,DevOps,Shell Scripting,28
+Q00418,"What is the output of the following Bash command?
+echo $((81 - 42))",50,35,39,34,C,DevOps,Shell Scripting,17
+Q00419,"What is the output of the following Bash command?
+echo $((39 * 90))",3512,2933,2776,3510,D,DevOps,Shell Scripting,26
+Q00420,"What is the output of the following Bash command?
+echo $((81 + 94))",200,186,175,223,C,DevOps,Shell Scripting,23
+Q00421,"What is the output of the following Bash command?
+echo $((53 - 71))",-15,-16,-18,-17,C,DevOps,Shell Scripting,35
+Q00422,"What is the output of the following Bash command?
+echo $((99 + 77))",195,176,166,132,B,DevOps,Shell Scripting,27
+Q00423,"What is the output of the following Bash command?
+echo $((24 * 30))",838,581,720,799,C,DevOps,Shell Scripting,25
+Q00424,"What is the output of the following Bash command?
+echo $((9 - 69))",-58,-60,-59,-57,B,DevOps,Shell Scripting,32
+Q00425,"What is the output of the following Bash command?
+echo $((25 * 86))",2150,2545,1781,1820,A,DevOps,Shell Scripting,31
+Q00426,"What is the output of the following Bash command?
+echo $((97 + 100))",209,215,150,197,D,DevOps,Shell Scripting,29
+Q00427,"What is the output of the following Bash command?
+echo $((12 - 43))",-28,-31,-29,-30,B,DevOps,Shell Scripting,29
+Q00428,"What is the output of the following Bash command?
+echo $((95 - 96))",-1,2,0,1,A,DevOps,Shell Scripting,28
+Q00429,"What is the output of the following Bash command?
+echo $((71 + 67))",176,138,174,165,B,DevOps,Shell Scripting,16
+Q00430,"What does the following cron expression mean?
+30 * * * *",Runs once every hour at minute 0,Runs once every hour at minute 30,Runs once every day at 11:30,Runs once every hour at minute 15,B,DevOps,CI/CD,35
+Q00431,"What is the output of the following Bash command?
+echo $((70 - 72))",1,3,0,-2,D,DevOps,Shell Scripting,15
+Q00432,"What is the output of the following Bash command?
+echo $((45 + 96))",158,141,163,145,B,DevOps,Shell Scripting,24
+Q00433,"What does the following cron expression mean?
+15 7 * * *",Runs once every day at 00:15,Runs once every day at 07:15,Runs once every day at 20:15,Runs once every day at 15:15,B,DevOps,CI/CD,58
+Q00434,"What is the output of the following Bash command?
+echo $((30 + 16))",40,33,58,46,D,DevOps,Shell Scripting,25
+Q00435,"What is the output of the following Bash command?
+echo $((31 - 98))",-64,-65,-67,-66,C,DevOps,Shell Scripting,18
+Q00436,"What is the output of the following Bash command?
+echo $((87 - 54))",37,36,33,31,C,DevOps,Shell Scripting,18
+Q00437,"What is the output of the following Bash command?
+echo $((13 + 25))",38,40,46,28,A,DevOps,Shell Scripting,30
+Q00438,"What is the output of the following Bash command?
+echo $((43 - 16))",18,22,26,27,D,DevOps,Shell Scripting,18
+Q00439,"What is the output of the following Bash command?
+echo $((66 - 70))",2,1,0,-4,D,DevOps,Shell Scripting,24
+Q00440,Which AWS service automatically distributes incoming traffic across multiple EC2 instances?,AWS Lambda,Auto Scaling alone,Elastic Load Balancing (ELB),Amazon S3,C,DevOps,Cloud Computing (AWS),30
+Q00441,"What is the output of the following Bash command?
+echo $((44 * 55))",2499,2420,2710,2149,B,DevOps,Shell Scripting,19
+Q00442,"What is the output of the following Bash command?
+echo $((79 - 7))",82,72,85,61,B,DevOps,Shell Scripting,23
+Q00443,"What is the output of the following Bash command?
+echo $((24 * 12))",335,268,283,288,D,DevOps,Shell Scripting,33
+Q00444,"What is the output of the following Bash command?
+echo $((42 - 10))",34,32,36,42,B,DevOps,Shell Scripting,30
+Q00445,"What is the output of the following Bash command?
+echo $((60 + 53))",130,101,113,105,C,DevOps,Shell Scripting,31
+Q00446,"What is the output of the following Bash command?
+echo $((41 - 39))",2,1,5,3,A,DevOps,Shell Scripting,16
+Q00447,"What is the output of the following Bash command?
+echo $((61 - 68))",-5,-4,-7,-6,C,DevOps,Shell Scripting,17
+Q00448,"What is the output of the following Bash command?
+echo $((10 - 24))",-12,-14,-11,-13,B,DevOps,Shell Scripting,20
+Q00449,"What is the output of the following Bash command?
+echo $((100 - 91))",9,3,7,12,A,DevOps,Shell Scripting,27
+Q00450,"What is the output of the following Bash command?
+echo $((27 + 9))",49,22,31,36,D,DevOps,Shell Scripting,25
+Q00451,"What is the output of the following Bash command?
+echo $((58 * 20))",954,891,1402,1160,D,DevOps,Shell Scripting,25
+Q00452,"What does the following cron expression mean?
+30 22 * * *",Runs once every day at 13:30,Runs once every day at 19:30,Runs once every day at 12:30,Runs once every day at 22:30,D,DevOps,CI/CD,56
+Q00453,"What is the output of the following Bash command?
+echo $((76 * 6))",395,525,517,456,D,DevOps,Shell Scripting,20
+Q00454,"What is the output of the following Bash command?
+echo $((63 * 14))",875,915,882,1023,C,DevOps,Shell Scripting,27
+Q00455,Which HTTP status code indicates that the requested resource was not found?,404 Not Found,500 Internal Server Error,200 OK,403 Forbidden,A,DevOps,Networking,19
+Q00456,"What is the output of the following Bash command?
+echo $((5 * 4))",29,20,22,26,B,DevOps,Shell Scripting,25
+Q00457,"What is the output of the following Bash command?
+echo $((54 - 27))",23,18,27,16,C,DevOps,Shell Scripting,25
+Q00458,"What is the output of the following Bash command?
+echo $((71 - 59))",12,9,4,20,A,DevOps,Shell Scripting,24
+Q00459,"What is the output of the following Bash command?
+echo $((11 * 26))",288,269,286,311,C,DevOps,Shell Scripting,24
+Q00460,"What is the output of the following Bash command?
+echo $((11 * 84))",702,924,798,864,B,DevOps,Shell Scripting,32
+Q00461,"What is the output of the following Bash command?
+echo $((95 + 86))",198,162,181,219,C,DevOps,Shell Scripting,29
+Q00462,"What is the output of the following Bash command?
+echo $((28 - 21))",9,7,6,10,B,DevOps,Shell Scripting,16
+Q00463,"What is the output of the following Bash command?
+echo $((73 - 92))",-18,-16,-17,-19,D,DevOps,Shell Scripting,22
+Q00464,"What is the output of the following Bash command?
+echo $((90 - 88))",3,5,0,2,D,DevOps,Shell Scripting,16
+Q00465,"What is the output of the following Bash command?
+echo $((7 + 92))",99,125,117,92,A,DevOps,Shell Scripting,23
+Q00466,"What is the output of the following Bash command?
+echo $((89 * 36))",2720,3527,3676,3204,D,DevOps,Shell Scripting,31
+Q00467,Which Linux command displays the manual/help page for another command?,help,man,info only,--man,B,DevOps,Linux Commands,28
+Q00468,"What is the output of the following Bash command?
+echo $((97 - 47))",49,57,50,56,C,DevOps,Shell Scripting,16
+Q00469,"What is the output of the following Bash command?
+echo $((7 - 12))",0,1,-5,-2,C,DevOps,Shell Scripting,17
+Q00470,"What is the output of the following Bash command?
+echo $((55 + 37))",116,92,77,106,B,DevOps,Shell Scripting,26
+Q00471,Which Kubernetes object provides a stable network endpoint to access a set of Pods?,Service,Deployment,Secret,Ingress,A,DevOps,Kubernetes,34
+Q00472,"What is the output of the following Bash command?
+echo $((75 - 38))",35,39,37,23,C,DevOps,Shell Scripting,33
+Q00473,"What is the output of the following Bash command?
+echo $((3 - 88))",-85,-83,-82,-84,A,DevOps,Shell Scripting,33
+Q00474,"What is the output of the following Bash command?
+echo $((70 + 4))",63,54,74,86,C,DevOps,Shell Scripting,32
+Q00475,"What does the following cron expression mean?
+0 10 * * *",Runs once every day at 23:00,Runs once every day at 11:00,Runs once every day at 08:00,Runs once every day at 10:00,D,DevOps,CI/CD,38
+Q00476,"What is the output of the following Bash command?
+echo $((21 + 30))",37,39,54,51,D,DevOps,Shell Scripting,31
+Q00477,"What does the following cron expression mean?
+30 7 * * *",Runs once every day at 00:30,Runs once every day at 07:30,Runs once every day at 13:30,Runs once every day at 12:30,B,DevOps,CI/CD,41
+Q00478,Which AWS service is a global Content Delivery Network (CDN)?,Amazon CloudFront,Amazon VPC,AWS IAM,Amazon Route 53,A,DevOps,Cloud Computing (AWS),43
+Q00479,"What is the output of the following Bash command?
+echo $((41 + 18))",59,60,65,42,A,DevOps,Shell Scripting,22
+Q00480,"What does the following cron expression mean?
+30 20 * * *",Runs once every day at 15:30,Runs once every day at 20:30,Runs once every day at 13:30,Runs once every day at 21:30,B,DevOps,CI/CD,50
+Q00481,"What does the following cron expression mean?
+0 7 * * *",Runs once every day at 20:00,Runs once every day at 07:00,Runs once every minute,Runs once every day at 02:00,B,DevOps,CI/CD,56
+Q00482,"What is the output of the following Bash command?
+echo $((85 + 31))",102,116,130,88,B,DevOps,Shell Scripting,33
+Q00483,"What is the output of the following Bash command?
+echo $((66 - 73))",-7,-4,-5,-6,A,DevOps,Shell Scripting,24
+Q00484,"What does the following cron expression mean?
+0 12 * * *",Runs once every day at 02:00,Runs once every day at 22:00,Runs once every day at 12:00,Runs once every day at 15:00,C,DevOps,CI/CD,55
+Q00485,"What does the following cron expression mean?
+15 21 * * *",Runs once every day at 21:15,Runs once every day at 00:15,Runs once every day at 07:15,Runs once every day at 04:15,A,DevOps,CI/CD,47
+Q00486,"What is the output of the following Bash command?
+echo $((68 + 70))",138,124,125,109,A,DevOps,Shell Scripting,21
+Q00487,"What does the following cron expression mean?
+0 11 * * *",Runs once every day at 21:00,Runs once every day at 20:00,Runs once every minute,Runs once every day at 11:00,D,DevOps,CI/CD,39
+Q00488,"What is the output of the following Bash command?
+echo $((33 * 34))",1065,869,1082,1122,D,DevOps,Shell Scripting,28
+Q00489,"What is the output of the following Bash command?
+echo $((34 + 18))",61,52,43,40,B,DevOps,Shell Scripting,26
+Q00490,"What is the output of the following Bash command?
+echo $((23 + 95))",98,134,118,120,C,DevOps,Shell Scripting,17
+Q00491,"What is the output of the following Bash command?
+echo $((56 + 16))",72,83,68,75,A,DevOps,Shell Scripting,23
+Q00492,Which file is used to specify intentionally untracked files that Git should ignore?,.gitmodules,.gitattributes,.gitconfig,.gitignore,D,DevOps,Git Version Control,21
+Q00493,What is a multi-stage Docker build primarily used for?,Reducing final image size by separating build dependencies from the runtime image,Building images for multiple operating systems automatically,Encrypting image layers,Running multiple containers simultaneously,A,DevOps,Docker,39
+Q00494,How many usable host IP addresses are available in a subnet with a /26 CIDR prefix?,47,84,68,62,D,DevOps,Networking,53
+Q00495,"What is the output of the following Bash command?
+echo $((92 * 31))",2812,2301,3453,2852,D,DevOps,Shell Scripting,23
+Q00496,"What is the output of the following Bash command?
+echo $((90 - 10))",105,91,80,100,C,DevOps,Shell Scripting,34
+Q00497,Which Dockerfile instruction defines the default command to run when a container starts?,CMD,COPY,RUN,FROM,A,DevOps,Docker,25
+Q00498,"What is the output of the following Bash command?
+echo $((78 - 41))",39,37,24,30,B,DevOps,Shell Scripting,31
+Q00499,"What is the output of the following Bash command?
+echo $((29 * 27))",764,783,682,902,B,DevOps,Shell Scripting,25
+Q00500,"What is the output of the following Bash command?
+echo $((93 + 2))",95,94,78,118,A,DevOps,Shell Scripting,35
+Q00501,"What is the output of the following Bash command?
+echo $((83 + 26))",109,100,98,85,A,DevOps,Shell Scripting,21
+Q00502,"What is the output of the following Bash command?
+echo $((82 - 65))",9,18,17,25,C,DevOps,Shell Scripting,30
+Q00503,"What is the output of the following Bash command?
+echo $((63 * 42))",2442,3269,2692,2646,D,DevOps,Shell Scripting,29
+Q00504,Which HTTP status code indicates the server understood the request but refuses to authorize it?,401 Unauthorized,404 Not Found,403 Forbidden,500 Internal Server Error,C,DevOps,Networking,16
+Q00505,"What is the output of the following Bash command?
+echo $((43 - 71))",-27,-26,-25,-28,D,DevOps,Shell Scripting,21
+Q00506,"What is the output of the following Bash command?
+echo $((58 * 93))",6689,5256,5026,5394,D,DevOps,Shell Scripting,35
+Q00507,"What is the output of the following Bash command?
+echo $((17 + 55))",50,72,76,73,B,DevOps,Shell Scripting,32
+Q00508,"What is the output of the following Bash command?
+echo $((14 - 72))",-55,-56,-58,-57,C,DevOps,Shell Scripting,20
+Q00509,"What does the following cron expression mean?
+0 8 * * *",Runs once every day at 15:00,Runs once every hour at minute 45,Runs once every day at 08:00,Runs once every day at 05:00,C,DevOps,CI/CD,50
+Q00510,"What is the output of the following Bash command?
+echo $((69 * 47))",3870,3716,3243,3340,C,DevOps,Shell Scripting,29
+Q00511,"What is the output of the following Bash command?
+echo $((59 * 84))",4242,5508,4481,4956,D,DevOps,Shell Scripting,31
+Q00512,Which command stops a running Docker container gracefully?,docker rm,docker kill,docker stop,docker pause,C,DevOps,Docker,15
+Q00513,"What does the following cron expression mean?
+30 15 * * *",Runs once every day at 22:30,Runs once every day at 09:30,Runs once every day at 15:30,Runs once every minute,C,DevOps,CI/CD,59
+Q00514,"What is the output of the following Bash command?
+echo $((54 * 18))",1024,1166,972,1054,C,DevOps,Shell Scripting,18
+Q00515,"What is the output of the following Bash command?
+echo $((14 + 19))",36,33,45,38,B,DevOps,Shell Scripting,35
+Q00516,"What is the output of the following Bash command?
+echo $((58 - 53))",5,10,3,6,A,DevOps,Shell Scripting,24
+Q00517,"What is the output of the following Bash command?
+echo $((36 * 3))",79,76,95,108,D,DevOps,Shell Scripting,30
+Q00518,"What is the output of the following Bash command?
+echo $((64 - 88))",-21,-23,-24,-22,C,DevOps,Shell Scripting,35
+Q00519,"What is the output of the following Bash command?
+echo $((57 * 96))",4794,5472,4642,5795,B,DevOps,Shell Scripting,27
+Q00520,What does CI/CD stand for?,Central Integration / Central Distribution,Continuous Integration / Continuous Delivery (or Deployment),Code Integration / Code Deployment,Continuous Inspection / Continuous Debugging,B,DevOps,CI/CD,31
+Q00521,"What is the output of the following Bash command?
+echo $((45 * 33))",1644,1615,1596,1485,D,DevOps,Shell Scripting,35
+Q00522,"What is the output of the following Bash command?
+echo $((1 + 44))",30,31,45,35,C,DevOps,Shell Scripting,23
+Q00523,What is the main difference between a Docker image and a Docker container?,"A container is stored on Docker Hub, an image is not",An image runs processes; a container does not,They are exactly the same thing,An image is a static blueprint; a container is a running (or stopped) instance of that image,D,DevOps,Docker,25
+Q00524,"What is the output of the following Bash command?
+echo $((86 + 84))",197,157,170,168,C,DevOps,Shell Scripting,30
+Q00525,"What is the output of the following Bash command?
+echo $((31 + 21))",67,62,52,49,C,DevOps,Shell Scripting,22
+Q00526,"What is the output of the following Bash command?
+echo $((10 * 20))",228,175,184,200,D,DevOps,Shell Scripting,24
+Q00527,"What is the output of the following Bash command?
+echo $((45 * 24))",1080,1127,1165,1250,A,DevOps,Shell Scripting,24
+Q00528,"What is the output of the following Bash command?
+echo $((4 * 46))",221,184,203,197,B,DevOps,Shell Scripting,17
+Q00529,"What is the output of the following Bash command?
+echo $((17 * 75))",1533,1512,1275,1551,C,DevOps,Shell Scripting,26
+Q00530,Which HTTP status code indicates a successful request?,200 OK,500 Internal Server Error,404 Not Found,301 Moved Permanently,A,DevOps,Networking,38
+Q00531,"What is the output of the following Bash command?
+echo $((73 - 36))",37,35,30,50,A,DevOps,Shell Scripting,33
+Q00532,"What is the output of the following Bash command?
+echo $((56 + 52))",108,118,105,107,A,DevOps,Shell Scripting,35
+Q00533,"What is the output of the following Bash command?
+echo $((11 + 66))",53,73,55,77,D,DevOps,Shell Scripting,25
+Q00534,"What is the output of the following Bash command?
+echo $((89 - 32))",57,54,74,60,A,DevOps,Shell Scripting,33
+Q00535,"What is the output of the following Bash command?
+echo $((20 - 78))",-57,-55,-56,-58,D,DevOps,Shell Scripting,22
+Q00536,"What is the output of the following Bash command?
+echo $((97 * 62))",7040,7025,4944,6014,D,DevOps,Shell Scripting,24
+Q00537,"What is the output of the following Bash command?
+echo $((60 * 1))",60,56,80,59,A,DevOps,Shell Scripting,21
+Q00538,"What is the output of the following Bash command?
+echo $((68 + 34))",114,104,116,102,D,DevOps,Shell Scripting,28
+Q00539,"What is the output of the following Bash command?
+echo $((97 + 59))",186,156,140,185,B,DevOps,Shell Scripting,25
+Q00540,"What is the output of the following Bash script?
+for i in $(seq 1 10); do echo $i; done | wc -l",14,4,5,10,D,DevOps,Shell Scripting,35
+Q00541,"What is the output of the following Bash command?
+echo $((100 * 29))",3373,3547,2900,2469,C,DevOps,Shell Scripting,16
+Q00542,Which kubectl command applies a configuration change defined in a YAML file?,kubectl describe,kubectl apply -f,kubectl delete,kubectl get,B,DevOps,Kubernetes,36
+Q00543,"What is the output of the following Bash command?
+echo $((52 * 75))",3612,3900,3429,3656,B,DevOps,Shell Scripting,27
+Q00544,"What is the output of the following Bash command?
+echo $((47 + 64))",111,109,104,105,A,DevOps,Shell Scripting,25
+Q00545,"What is the output of the following Bash command?
+echo $((15 + 60))",63,98,75,73,C,DevOps,Shell Scripting,29
+Q00546,"What is the output of the following Bash command?
+echo $((48 * 43))",1826,1998,2432,2064,D,DevOps,Shell Scripting,29
+Q00547,"What is the output of the following Bash command?
+echo $((45 - 79))",-32,-34,-33,-31,B,DevOps,Shell Scripting,32
+Q00548,"What is the output of the following Bash command?
+echo $((35 - 35))",3,0,5,4,B,DevOps,Shell Scripting,25
+Q00549,"What is the output of the following Bash command?
+echo $((97 - 52))",39,50,45,44,C,DevOps,Shell Scripting,35
+Q00550,"What does the following cron expression mean?
+30 23 * * *",Runs once every day at 13:30,Runs once every day at 10:30,Runs once every day at 23:30,Runs once every day at 19:30,C,DevOps,CI/CD,35
+Q00551,"What is the output of the following Bash command?
+echo $((59 - 25))",37,46,34,26,C,DevOps,Shell Scripting,22
+Q00552,"What is the output of the following Bash command?
+echo $((69 - 52))",19,18,21,17,D,DevOps,Shell Scripting,29
+Q00553,"What is the output of the following Bash command?
+echo $((68 - 7))",45,61,80,43,B,DevOps,Shell Scripting,25
+Q00554,"What is the output of the following Bash command?
+echo $((16 - 59))",-43,-41,-40,-42,A,DevOps,Shell Scripting,29
+Q00555,"What is the output of the following Bash command?
+echo $((10 - 98))",-88,-86,-85,-87,A,DevOps,Shell Scripting,16
+Q00556,"What is the output of the following Bash command?
+echo $((81 * 80))",7550,5772,6946,6480,D,DevOps,Shell Scripting,31
+Q00557,"What is the output of the following Bash command?
+echo $((67 * 56))",3402,3924,3752,3655,C,DevOps,Shell Scripting,29
+Q00558,"What is the output of the following Bash command?
+echo $((55 - 7))",48,42,60,37,A,DevOps,Shell Scripting,20
+Q00559,"What is the output of the following Bash command?
+echo $((7 - 48))",-40,-41,-39,-38,B,DevOps,Shell Scripting,32
+Q00560,"What is the output of the following Bash command?
+echo $((20 - 57))",-34,-36,-37,-35,C,DevOps,Shell Scripting,31
+Q00561,"What is the output of the following Bash command?
+echo $((55 + 100))",150,155,137,124,B,DevOps,Shell Scripting,34
+Q00562,"What is the output of the following Bash command?
+echo $((76 - 86))",-8,-7,-9,-10,D,DevOps,Shell Scripting,28
+Q00563,What is the purpose of a CI/CD pipeline's 'build' stage?,Compiling source code and packaging the application into a deployable artifact,Running the application in production,Monitoring application performance,Backing up the database,A,DevOps,CI/CD,20
+Q00564,"What is the output of the following Bash command?
+echo $((38 - 47))",-7,-6,-8,-9,D,DevOps,Shell Scripting,19
+Q00565,"What is the output of the following Bash command?
+echo $((63 + 35))",93,81,98,103,C,DevOps,Shell Scripting,23
+Q00566,"What is the output of the following Bash command?
+echo $((42 - 51))",-9,-6,-7,-8,A,DevOps,Shell Scripting,23
+Q00567,"What is the output of the following Bash command?
+echo $((16 - 98))",-82,-79,-81,-80,A,DevOps,Shell Scripting,16
+Q00568,"What is the output of the following Bash command?
+echo $((87 + 73))",200,150,160,119,C,DevOps,Shell Scripting,20
+Q00569,"What is the output of the following Bash command?
+echo $((19 * 84))",1972,1596,1324,1428,B,DevOps,Shell Scripting,35
+Q00570,"What is the output of the following Bash command?
+echo $((11 * 3))",25,24,42,33,D,DevOps,Shell Scripting,19
+Q00571,"What does the following cron expression mean?
+15 22 * * *",Runs once every day at 03:15,Runs once every day at 18:15,Runs once every day at 22:15,Runs once every day at 07:15,C,DevOps,CI/CD,50
+Q00572,What is the default port number used by FTP (control connection)?,69,22,21,20,C,DevOps,Networking,35
+Q00573,"What is the output of the following Bash command?
+echo $((94 + 18))",96,112,98,84,B,DevOps,Shell Scripting,27
+Q00574,"What is the output of the following Bash command?
+echo $((20 + 1))",22,18,23,21,D,DevOps,Shell Scripting,17
+Q00575,"What is the output of the following Bash command?
+echo $((94 * 48))",3995,4512,5338,4321,B,DevOps,Shell Scripting,33
+Q00576,"What is the output of the following Bash command?
+echo $((22 - 1))",28,25,13,21,D,DevOps,Shell Scripting,21
+Q00577,"What is the output of the following Bash command?
+echo $((60 * 42))",2709,2276,3041,2520,D,DevOps,Shell Scripting,16
+Q00578,What is the difference between Continuous Delivery and Continuous Deployment?,Continuous Delivery does not involve automated testing,They are identical concepts,Continuous Deployment is only for staging environments,"Continuous Delivery requires manual approval before production release, while Continuous Deployment releases automatically",D,DevOps,CI/CD,50
+Q00579,"What is the output of the following Bash command?
+echo $((83 * 55))",3891,4565,5541,3992,B,DevOps,Shell Scripting,15
+Q00580,"What is the output of the following Bash command?
+echo $((55 * 89))",4786,5411,4418,4895,D,DevOps,Shell Scripting,32
+Q00581,"What is the output of the following Bash command?
+echo $((45 - 8))",28,37,33,43,B,DevOps,Shell Scripting,27
+Q00582,How many usable host IP addresses are available in a subnet with a /22 CIDR prefix?,973,897,721,"1,022",D,DevOps,Networking,58
+Q00583,"What is the output of the following Bash command?
+echo $((23 + 60))",83,73,58,103,A,DevOps,Shell Scripting,16
+Q00584,"What is the output of the following Bash command?
+echo $((98 + 6))",104,131,134,100,A,DevOps,Shell Scripting,24
+Q00585,"What is the output of the following Bash command?
+echo $((46 * 79))",3092,3793,3634,3070,C,DevOps,Shell Scripting,32
+Q00586,"What is the output of the following Bash command?
+echo $((33 + 98))",144,98,135,131,D,DevOps,Shell Scripting,25
+Q00587,"What is the output of the following Bash command?
+echo $((27 + 84))",133,141,119,111,D,DevOps,Shell Scripting,26
+Q00588,"What is the output of the following Bash command?
+echo $((2 * 80))",160,147,156,180,A,DevOps,Shell Scripting,25
+Q00589,"What is the output of the following Bash command?
+echo $((74 + 56))",165,137,130,160,C,DevOps,Shell Scripting,23
+Q00590,"What is the output of the following Bash command?
+echo $((65 + 98))",163,120,159,202,A,DevOps,Shell Scripting,33
+Q00591,"What is the output of the following Bash command?
+echo $((68 + 18))",111,90,93,86,D,DevOps,Shell Scripting,19
+Q00592,Which Dockerfile instruction documents the port a container listens on?,PORT,LISTEN,EXPOSE,BIND,C,DevOps,Docker,32
+Q00593,"What is the output of the following Bash command?
+echo $((99 - 18))",81,100,78,65,A,DevOps,Shell Scripting,27
+Q00594,"What does the following cron expression mean?
+0 3 * * *",Runs once every week on Sunday,Runs once every day at 14:00,Runs once every day at 03:00,Runs once every day at 19:00,C,DevOps,CI/CD,46
+Q00595,"What is the output of the following Bash command?
+echo $((68 + 23))",85,113,91,69,C,DevOps,Shell Scripting,35
+Q00596,"What is the output of the following Bash command?
+echo $((20 * 27))",493,540,461,423,B,DevOps,Shell Scripting,30
+Q00597,"What is the output of the following Bash command?
+echo $((97 - 3))",94,100,95,113,A,DevOps,Shell Scripting,22
+Q00598,"What is the output of the following Bash command?
+echo $((78 * 61))",3635,5338,4758,5851,C,DevOps,Shell Scripting,24
+Q00599,"What is the output of the following Bash command?
+echo $((97 - 58))",39,29,37,43,A,DevOps,Shell Scripting,35
+Q00600,"What does the following cron expression mean?
+15 18 * * *",Runs once every day at 18:15,Runs once every day at 04:15,Runs once every day at 14:15,Runs once every day at 00:15,A,DevOps,CI/CD,60
+Q00601,"What is the output of the following Bash command?
+echo $((58 - 67))",-9,-6,-8,-7,A,DevOps,Shell Scripting,28
+Q00602,How many usable host IP addresses are available in a subnet with a /23 CIDR prefix?,510,440,361,649,A,DevOps,Networking,64
+Q00603,"What is the output of the following Bash command?
+echo $((83 * 22))",1525,2240,1936,1826,D,DevOps,Shell Scripting,33
+Q00604,"What does the following cron expression mean?
+15 12 * * *",Runs once every day at 18:15,Runs once every hour at minute 30,Runs once every day at 04:15,Runs once every day at 12:15,D,DevOps,CI/CD,48
+Q00605,"What is the output of the following Bash command?
+echo $((77 + 94))",179,198,171,145,C,DevOps,Shell Scripting,20
+Q00606,"Which AWS service manages user identities, permissions, and access control?",Amazon Route 53,Amazon VPC,AWS IAM (Identity and Access Management),Amazon CloudFront,C,DevOps,Cloud Computing (AWS),40
+Q00607,"What does the following cron expression mean?
+45 16 * * *",Runs once every day at 23:45,Runs once every day at 16:45,Runs once every day at 22:45,Runs once every day at 10:45,B,DevOps,CI/CD,49
+Q00608,"What is the output of the following Bash command?
+echo $((53 * 35))",2114,1855,1447,1983,B,DevOps,Shell Scripting,29
+Q00609,"What is the output of the following Bash command?
+echo $((59 - 88))",-27,-29,-28,-26,B,DevOps,Shell Scripting,15
+Q00610,"What is the output of the following Bash command?
+echo $((77 - 86))",-6,-7,-8,-9,D,DevOps,Shell Scripting,18
+Q00611,"What is the output of the following Bash command?
+echo $((20 * 34))",680,722,562,644,A,DevOps,Shell Scripting,30
+Q00612,"What is the output of the following Bash command?
+echo $((97 * 49))",4259,4753,4146,4064,B,DevOps,Shell Scripting,23
+Q00613,How many usable host IP addresses are available in a subnet with a /24 CIDR prefix?,252,254,173,315,B,DevOps,Networking,54
+Q00614,"What is the output of the following Bash command?
+echo $((26 * 55))",1414,1537,1480,1430,D,DevOps,Shell Scripting,21
+Q00615,"What is the output of the following Bash command?
+echo $((80 - 56))",28,15,24,17,C,DevOps,Shell Scripting,29
+Q00616,"What is the output of the following Bash command?
+echo $((45 * 48))",2634,1788,2392,2160,D,DevOps,Shell Scripting,28
+Q00617,"What is the output of the following Bash command?
+echo $((66 + 59))",121,125,128,149,B,DevOps,Shell Scripting,25
+Q00618,"What is the output of the following Bash command?
+echo $((93 - 35))",43,44,58,69,C,DevOps,Shell Scripting,17
+Q00619,"What is the output of the following Bash command?
+echo $((51 - 48))",3,8,2,7,A,DevOps,Shell Scripting,28
+Q00620,"What is the output of the following Bash command?
+echo $((9 * 63))",449,573,567,673,C,DevOps,Shell Scripting,21
+Q00621,"What is the output of the following Bash command?
+echo $((16 - 33))",-15,-16,-17,-14,C,DevOps,Shell Scripting,22
+Q00622,"What does the following cron expression mean?
+0 0 * * *",Runs once every day at 20:00,Runs once every day at 19:00,Runs once every day at 17:00,Runs once every day at 00:00,D,DevOps,CI/CD,45
+Q00623,"What is the output of the following Bash command?
+echo $((86 - 49))",50,38,34,37,D,DevOps,Shell Scripting,26
+Q00624,"What is the output of the following Bash command?
+echo $((61 - 97))",-35,-33,-34,-36,D,DevOps,Shell Scripting,20
+Q00625,"What is the output of the following Bash command?
+echo $((7 + 6))",13,8,17,10,A,DevOps,Shell Scripting,24
+Q00626,"What is the output of the following Bash command?
+echo $((5 - 59))",-52,-54,-51,-53,B,DevOps,Shell Scripting,17
+Q00627,"What is the output of the following Bash command?
+echo $((64 + 22))",101,86,88,102,B,DevOps,Shell Scripting,31
+Q00628,"What is the output of the following Bash command?
+echo $((3 - 27))",-21,-23,-22,-24,D,DevOps,Shell Scripting,24
+Q00629,"What is the output of the following Bash command?
+echo $((46 * 24))",1093,1104,861,1197,B,DevOps,Shell Scripting,22
+Q00630,"What is the output of the following Bash command?
+echo $((96 - 79))",13,20,17,26,C,DevOps,Shell Scripting,31
+Q00631,"What is the output of the following Bash command?
+echo $((55 - 99))",-42,-43,-44,-41,C,DevOps,Shell Scripting,27
+Q00632,"What does the following cron expression mean?
+15 10 * * *",Runs once every day at 10:15,Runs once every day at 23:15,Runs once every day at 02:15,Runs once every day at 04:15,A,DevOps,CI/CD,42
+Q00633,"What is the output of the following Bash command?
+echo $((45 - 97))",-52,-51,-49,-50,A,DevOps,Shell Scripting,28
+Q00634,"What does the following cron expression mean?
+30 18 * * *",Runs once every day at 00:30,Runs once every day at 12:30,Runs once every day at 18:30,Runs once every hour at minute 0,C,DevOps,CI/CD,35
+Q00635,"What is the output of the following Bash command?
+echo $((91 - 100))",-9,-8,-7,-6,A,DevOps,Shell Scripting,30
+Q00636,"What is the output of the following Bash command?
+echo $((51 * 69))",4254,3519,2684,4244,B,DevOps,Shell Scripting,23
+Q00637,"What is the output of the following Bash command?
+echo $((85 - 16))",61,56,69,82,C,DevOps,Shell Scripting,33
+Q00638,"What does the following cron expression mean?
+45 23 * * *",Runs once every day at 19:45,Runs once every day at 04:45,Runs once every day at 23:45,Runs once every day at 01:45,C,DevOps,CI/CD,46
+Q00639,"What is the output of the following Bash command?
+echo $((20 + 38))",58,63,50,40,A,DevOps,Shell Scripting,33
+Q00640,"What is the output of the following Bash command?
+echo $((17 * 55))",1018,935,885,1084,B,DevOps,Shell Scripting,35
+Q00641,"What is the output of the following Bash command?
+echo $((15 * 48))",799,580,780,720,D,DevOps,Shell Scripting,22
+Q00642,"What is the output of the following Bash command?
+echo $((32 - 79))",-44,-45,-46,-47,D,DevOps,Shell Scripting,18
+Q00643,"What is the output of the following Bash command?
+echo $((36 - 79))",-43,-42,-40,-41,A,DevOps,Shell Scripting,33
+Q00644,"What is the output of the following Bash command?
+echo $((74 * 76))",6476,5624,5640,4755,B,DevOps,Shell Scripting,25
+Q00645,"What is the output of the following Bash command?
+echo $((54 + 10))",72,60,49,64,D,DevOps,Shell Scripting,19
+Q00646,"What is the output of the following Bash command?
+echo $((83 - 67))",21,14,17,16,D,DevOps,Shell Scripting,34
+Q00647,"What is the output of the following Bash command?
+echo $((66 - 1))",45,65,52,51,B,DevOps,Shell Scripting,23
+Q00648,"What does the following cron expression mean?
+15 5 * * *",Runs once every day at 13:15,Runs once every day at 05:15,Runs once every day at 06:15,Runs once every day at 03:15,B,DevOps,CI/CD,53
+Q00649,"What is the output of the following Bash command?
+echo $((77 * 71))",5467,6033,6501,5852,A,DevOps,Shell Scripting,21
+Q00650,"What is the output of the following Bash command?
+echo $((97 * 22))",2246,2265,2134,2648,C,DevOps,Shell Scripting,31
+Q00651,"What is the output of the following Bash command?
+echo $((28 * 90))",2423,2180,2520,2622,C,DevOps,Shell Scripting,16
+Q00652,What is a 'canary deployment' strategy?,Gradually rolling out a change to a small subset of users before a full rollout,Deploying an application only on weekends,A security scanning technique,A type of database migration,A,DevOps,CI/CD,42
+Q00653,"What is the output of the following Bash command?
+echo $((78 - 13))",68,65,58,48,B,DevOps,Shell Scripting,33
+Q00654,"What is the output of the following Bash command?
+echo $((59 - 26))",41,20,33,43,C,DevOps,Shell Scripting,35
+Q00655,"What is the output of the following Bash command?
+echo $((94 + 24))",118,140,101,95,A,DevOps,Shell Scripting,33
+Q00656,"What is the output of the following Bash command?
+echo $((49 * 83))",3892,3837,4067,4906,C,DevOps,Shell Scripting,16
+Q00657,"What is the output of the following Bash command?
+echo $((1 - 67))",-65,-64,-66,-63,C,DevOps,Shell Scripting,19
+Q00658,Which AWS service automatically adjusts the number of EC2 instances based on demand?,Elastic Load Balancing,Amazon CloudWatch,AWS IAM,Auto Scaling,D,DevOps,Cloud Computing (AWS),39
+Q00659,"What is the output of the following Bash command?
+echo $((88 * 51))",4488,5466,3463,4147,A,DevOps,Shell Scripting,35
+Q00660,What is the main goal of Continuous Integration?,Frequently merging and testing code changes to detect issues early,Writing documentation automatically,Deploying code directly to production without testing,Replacing version control systems,A,DevOps,CI/CD,43
+Q00661,"What is the output of the following Bash command?
+echo $((70 - 16))",56,46,54,60,C,DevOps,Shell Scripting,33
+Q00662,"What is the output of the following Bash command?
+echo $((82 + 75))",144,135,188,157,D,DevOps,Shell Scripting,22
+Q00663,What does the Horizontal Pod Autoscaler (HPA) do?,Increases the size of a single Pod's resources,Manages Secret rotation,Schedules Pods onto specific nodes,Automatically adjusts the number of Pod replicas based on observed metrics like CPU utilization,D,DevOps,Kubernetes,46
+Q00664,"What is the output of the following Bash command?
+echo $((98 * 60))",5255,4574,5880,5227,C,DevOps,Shell Scripting,17
+Q00665,"What is the output of the following Bash command?
+echo $((6 + 51))",62,72,66,57,D,DevOps,Shell Scripting,21
+Q00666,"What is the output of the following Bash command?
+echo $((83 - 77))",12,5,10,6,D,DevOps,Shell Scripting,18
+Q00667,"What does the following cron expression mean?
+30 12 * * *",Runs once every day at 18:30,Runs once every day at 10:30,Runs once every day at 01:30,Runs once every day at 12:30,D,DevOps,CI/CD,39
+Q00668,"What is the output of the following Bash command?
+echo $((56 + 80))",136,150,109,147,A,DevOps,Shell Scripting,29
+Q00669,"What is the output of the following Bash command?
+echo $((74 - 5))",79,69,74,77,B,DevOps,Shell Scripting,25
+Q00670,"What is the output of the following Bash command?
+echo $((48 * 95))",3784,4267,3777,4560,D,DevOps,Shell Scripting,30
+Q00671,"What is the output of the following Bash command?
+echo $((93 - 60))",37,33,30,28,B,DevOps,Shell Scripting,32
+Q00672,"What is the output of the following Bash command?
+echo $((12 + 52))",64,69,71,74,A,DevOps,Shell Scripting,24
+Q00673,"What is the output of the following Bash script?
+for i in $(seq 1 6); do echo $i; done | wc -l",6,9,8,5,A,DevOps,Shell Scripting,23
+Q00674,"What is the output of the following Bash command?
+echo $((5 - 62))",-55,-56,-54,-57,D,DevOps,Shell Scripting,27
+Q00675,"What is the output of the following Bash command?
+echo $((36 * 17))",612,754,480,553,A,DevOps,Shell Scripting,18
+Q00676,"What is the output of the following Bash command?
+echo $((77 * 23))",1771,1327,1391,1859,A,DevOps,Shell Scripting,31
+Q00677,"What does the following cron expression mean?
+0 21 * * *",Runs once every day at 02:00,Runs once every day at 05:00,Runs once every day at 00:00,Runs once every day at 21:00,D,DevOps,CI/CD,58
+Q00678,"What does the following cron expression mean?
+30 10 * * *",Runs once every day at 20:30,Runs once every day at 03:30,Runs once every day at 10:30,Runs once every day at 01:30,C,DevOps,CI/CD,39
+Q00679,Which AWS service provides scalable object storage for files and backups?,Amazon EC2,Amazon EBS,Amazon VPC,Amazon S3,D,DevOps,Cloud Computing (AWS),21
+Q00680,"What is the output of the following Bash command?
+echo $((23 * 78))",2158,1636,1794,1456,C,DevOps,Shell Scripting,19
+Q00681,"Which transport layer protocol is connection-oriented and guarantees reliable, ordered delivery?",UDP,ICMP,TCP,IP,C,DevOps,Networking,41
+Q00682,"What does the following cron expression mean?
+45 4 * * *",Runs once every day at 01:45,Runs once every day at 04:45,Runs once every minute,Runs once every day at 02:45,B,DevOps,CI/CD,52
+Q00683,"What is the output of the following Bash command?
+echo $((44 - 22))",16,22,20,26,B,DevOps,Shell Scripting,19
+Q00684,"What does the following cron expression mean?
+0 5 * * *",Runs once every day at 21:00,Runs once every day at 12:00,Runs once every day at 03:00,Runs once every day at 05:00,D,DevOps,CI/CD,36
+Q00685,"What does the following cron expression mean?
+30 19 * * *",Runs once every day at 08:30,Runs once every day at 11:30,Runs once every day at 10:30,Runs once every day at 19:30,D,DevOps,CI/CD,48
+Q00686,"What is the output of the following Bash command?
+echo $((76 - 34))",43,50,30,42,D,DevOps,Shell Scripting,29
+Q00687,"What is the output of the following Bash command?
+echo $((58 + 24))",82,74,72,80,A,DevOps,Shell Scripting,24
+Q00688,"What is the output of the following Bash command?
+echo $((19 * 7))",129,133,146,151,B,DevOps,Shell Scripting,30
+Q00689,Which kubectl command displays running Pods in the current namespace?,kubectl describe nodes,kubectl logs,kubectl get pods,kubectl apply -f,C,DevOps,Kubernetes,58
+Q00690,"What is the output of the following Bash command?
+echo $((74 * 52))",3976,3848,3607,4080,B,DevOps,Shell Scripting,28
+Q00691,"What is the output of the following Bash command?
+echo $((61 * 23))",1301,1403,1095,1750,B,DevOps,Shell Scripting,31
+Q00692,"What is the output of the following Bash command?
+echo $((44 * 65))",2577,2936,2860,2481,C,DevOps,Shell Scripting,30
+Q00693,"What is the output of the following Bash command?
+echo $((12 * 21))",222,252,281,213,B,DevOps,Shell Scripting,24
+Q00694,"What is the output of the following Bash command?
+echo $((19 - 78))",-56,-59,-57,-58,B,DevOps,Shell Scripting,20
+Q00695,"What is the output of the following Bash command?
+echo $((54 - 28))",36,26,33,28,B,DevOps,Shell Scripting,19
+Q00696,"What is the output of the following Bash command?
+echo $((74 - 83))",-6,-9,-7,-8,B,DevOps,Shell Scripting,27
+Q00697,"What is the output of the following Bash command?
+echo $((55 + 17))",89,63,82,72,D,DevOps,Shell Scripting,18
+Q00698,"What is the output of the following Bash command?
+echo $((88 + 17))",105,118,88,120,A,DevOps,Shell Scripting,31
+Q00699,"What is the output of the following Bash command?
+echo $((1 - 96))",-95,-92,-94,-93,A,DevOps,Shell Scripting,32
+Q00700,Which Kubernetes object ensures exactly one Pod runs on every node in the cluster?,DaemonSet,Deployment,StatefulSet,ReplicaSet,A,DevOps,Kubernetes,51
+Q00701,"What is the output of the following Bash command?
+echo $((97 * 37))",3589,2725,4478,4089,A,DevOps,Shell Scripting,26
+Q00702,"What is the output of the following Bash command?
+echo $((35 * 7))",245,186,258,288,A,DevOps,Shell Scripting,23
+Q00703,"What is the output of the following Bash command?
+echo $((57 + 99))",188,146,113,156,D,DevOps,Shell Scripting,25
+Q00704,"What is the output of the following Bash command?
+echo $((75 - 82))",-5,-4,-6,-7,D,DevOps,Shell Scripting,32
+Q00705,"What is the output of the following Bash command?
+echo $((44 + 49))",120,109,93,107,C,DevOps,Shell Scripting,25
+Q00706,"What does the following cron expression mean?
+0 20 * * *",Runs once every day at 16:00,Runs once every day at 04:00,Runs once every day at 20:00,Runs once every day at 14:00,C,DevOps,CI/CD,39
+Q00707,"What does the following cron expression mean?
+15 16 * * *",Runs once every week on Sunday,Runs once every day at 09:15,Runs once every day at 19:15,Runs once every day at 16:15,D,DevOps,CI/CD,48
+Q00708,"What is the output of the following Bash command?
+echo $((10 * 90))",900,992,1051,686,A,DevOps,Shell Scripting,32
+Q00709,Which Git command creates a new commit with staged changes?,git add,git push,git commit,git merge,C,DevOps,Git Version Control,28
+Q00710,"What is the output of the following Bash command?
+echo $((95 + 40))",155,166,135,101,C,DevOps,Shell Scripting,34
+Q00711,"What is the output of the following Bash command?
+echo $((96 - 36))",59,60,41,70,B,DevOps,Shell Scripting,23
+Q00712,"What is the output of the following Bash command?
+echo $((92 - 35))",57,40,71,49,A,DevOps,Shell Scripting,15
+Q00713,"What is the output of the following Bash command?
+echo $((14 + 72))",92,86,95,66,B,DevOps,Shell Scripting,21
+Q00714,"What is the output of the following Bash command?
+echo $((14 - 54))",-40,-37,-39,-38,A,DevOps,Shell Scripting,26
+Q00715,"What is the output of the following Bash command?
+echo $((89 * 45))",3107,4005,4690,4728,B,DevOps,Shell Scripting,20
+Q00716,"What is the output of the following Bash command?
+echo $((69 * 95))",6153,6555,7499,5701,B,DevOps,Shell Scripting,29
+Q00717,Which Linux command is used to schedule recurring tasks?,cron (via crontab),systemctl,nohup,at once only,A,DevOps,Linux Commands,19
+Q00718,"What is the output of the following Bash command?
+echo $((6 - 68))",-59,-60,-61,-62,D,DevOps,Shell Scripting,29
+Q00719,"What does the following cron expression mean?
+0 19 * * *",Runs once every day at 05:00,Runs once every day at 14:00,Runs once every week on Sunday,Runs once every day at 19:00,D,DevOps,CI/CD,45
+Q00720,"What does the following cron expression mean?
+45 11 * * *",Runs once every day at 06:45,Runs once every day at 01:45,Runs once every day at 14:45,Runs once every day at 11:45,D,DevOps,CI/CD,51
+Q00721,"What is the output of the following Bash command?
+echo $((6 + 41))",47,36,63,38,A,DevOps,Shell Scripting,24
+Q00722,"What is the output of the following Bash command?
+echo $((67 * 30))",1642,2010,2424,1963,B,DevOps,Shell Scripting,24
+Q00723,"What is the output of the following Bash command?
+echo $((87 - 78))",11,9,8,16,B,DevOps,Shell Scripting,24
+Q00724,"What is the output of the following Bash command?
+echo $((21 * 74))",1575,1554,1562,1678,B,DevOps,Shell Scripting,23
+Q00725,"What is the output of the following Bash command?
+echo $((63 + 84))",118,147,181,139,B,DevOps,Shell Scripting,32
+Q00726,"What is the output of the following Bash command?
+echo $((59 + 15))",89,53,74,83,C,DevOps,Shell Scripting,32
+Q00727,Which Git command temporarily shelves uncommitted changes so you can switch branches cleanly?,git commit,git reset,git clean,git stash,D,DevOps,Git Version Control,20
+Q00728,"What is the output of the following Bash command?
+echo $((91 + 5))",124,87,96,121,C,DevOps,Shell Scripting,33
+Q00729,"What is the output of the following Bash command?
+echo $((94 + 74))",168,153,150,203,A,DevOps,Shell Scripting,17
+Q00730,"What is the output of the following Bash command?
+echo $((7 + 88))",78,89,79,95,D,DevOps,Shell Scripting,32
+Q00731,What is the purpose of a Kubernetes Namespace?,Defining network policies only,Logically partitioning cluster resources for organization and isolation between teams/projects,Scaling pods automatically,Storing container images,B,DevOps,Kubernetes,43
+Q00732,"What is the output of the following Bash command?
+echo $((64 * 52))",3328,2574,3130,3820,A,DevOps,Shell Scripting,19
+Q00733,"What is the output of the following Bash command?
+echo $((10 * 11))",110,99,89,107,A,DevOps,Shell Scripting,32
+Q00734,"What does the following cron expression mean?
+45 0 * * *",Runs once every day at 00:45,Runs once every day at 15:45,Runs once every day at 20:45,Runs once every day at 09:45,A,DevOps,CI/CD,55
+Q00735,"What is the output of the following Bash command?
+echo $((91 + 10))",115,110,101,97,C,DevOps,Shell Scripting,19
+Q00736,"What is the output of the following Bash command?
+echo $((36 - 99))",-61,-62,-60,-63,D,DevOps,Shell Scripting,23
+Q00737,Which protocol translates human-readable domain names into IP addresses?,DNS,ARP,HTTP,DHCP,A,DevOps,Networking,25
+Q00738,"What is the output of the following Bash command?
+echo $((20 + 21))",41,28,40,26,A,DevOps,Shell Scripting,30
+Q00739,"What is the output of the following Bash command?
+echo $((97 - 10))",87,89,71,66,A,DevOps,Shell Scripting,30
+Q00740,"What is the output of the following Bash command?
+echo $((20 * 60))",1335,1334,1200,1083,C,DevOps,Shell Scripting,24
+Q00741,"What is the output of the following Bash command?
+echo $((72 - 22))",50,36,61,59,A,DevOps,Shell Scripting,15
+Q00742,"What is the output of the following Bash command?
+echo $((60 - 28))",39,42,32,22,C,DevOps,Shell Scripting,34
+Q00743,"What is the output of the following Bash command?
+echo $((65 - 84))",-17,-18,-16,-19,D,DevOps,Shell Scripting,20
+Q00744,"What is the output of the following Bash command?
+echo $((6 + 40))",34,46,32,60,B,DevOps,Shell Scripting,19
+Q00745,"What is the output of the following Bash command?
+echo $((97 + 3))",119,100,75,71,B,DevOps,Shell Scripting,30
+Q00746,"What is the output of the following Bash command?
+echo $((33 + 95))",133,163,93,128,D,DevOps,Shell Scripting,34
+Q00747,"What is the output of the following Bash command?
+echo $((92 - 85))",13,12,7,4,C,DevOps,Shell Scripting,17
+Q00748,"What is the output of the following Bash command?
+echo $((74 - 78))",-4,1,0,2,A,DevOps,Shell Scripting,19
+Q00749,"What is the output of the following Bash command?
+echo $((70 + 41))",102,111,128,134,B,DevOps,Shell Scripting,34
+Q00750,"What is the output of the following Bash command?
+echo $((37 * 56))",1855,1769,2072,1891,C,DevOps,Shell Scripting,28
+Q00751,"What is the output of the following Bash command?
+echo $((80 + 98))",178,136,189,135,A,DevOps,Shell Scripting,18
+Q00752,"What is the output of the following Bash command?
+echo $((14 - 56))",-42,-41,-39,-40,A,DevOps,Shell Scripting,31
+Q00753,"What is the output of the following Bash command?
+echo $((97 + 16))",144,109,106,113,D,DevOps,Shell Scripting,34
+Q00754,"What is the output of the following Bash command?
+echo $((89 * 93))",9335,8083,7873,8277,D,DevOps,Shell Scripting,24
+Q00755,"What is the output of the following Bash command?
+echo $((57 * 8))",392,457,551,456,D,DevOps,Shell Scripting,17
+Q00756,"What is the output of the following Bash command?
+echo $((91 + 25))",116,102,101,85,A,DevOps,Shell Scripting,18
+Q00757,"What does the following cron expression mean?
+45 6 * * *",Runs once every day at 03:45,Runs once every day at 19:45,Runs once every day at 06:45,Runs once every hour at minute 15,C,DevOps,CI/CD,50
+Q00758,"What is the output of the following Bash command?
+echo $((59 + 2))",61,77,71,67,A,DevOps,Shell Scripting,17
+Q00759,"What is the output of the following Bash command?
+echo $((7 * 88))",686,471,616,507,C,DevOps,Shell Scripting,28
+Q00760,"What is the output of the following Bash command?
+echo $((99 * 82))",6270,8118,9561,9248,B,DevOps,Shell Scripting,35
+Q00761,"What is the output of the following Bash command?
+echo $((62 - 61))",1,4,0,3,A,DevOps,Shell Scripting,32
+Q00762,"What is the output of the following Bash command?
+echo $((94 - 52))",39,46,41,42,D,DevOps,Shell Scripting,16
+Q00763,"What is the output of the following Bash command?
+echo $((36 - 100))",-63,-62,-64,-61,C,DevOps,Shell Scripting,31
+Q00764,"What is the output of the following Bash command?
+echo $((71 - 70))",1,6,5,0,A,DevOps,Shell Scripting,32
+Q00765,"What does the following cron expression mean?
+0 6 * * *",Runs once every day at 09:00,Runs once every hour at minute 45,Runs once every day at 06:00,Runs once every day at 00:00,C,DevOps,CI/CD,58
+Q00766,"What is the output of the following Bash command?
+echo $((42 * 53))",2226,2709,1950,2112,A,DevOps,Shell Scripting,33
+Q00767,"What is the output of the following Bash command?
+echo $((97 + 36))",108,167,133,168,C,DevOps,Shell Scripting,28
+Q00768,"What does the following cron expression mean?
+45 12 * * *",Runs once every day at 01:45,Runs once every day at 00:45,Runs once every hour at minute 30,Runs once every day at 12:45,D,DevOps,CI/CD,42
+Q00769,"What is the output of the following Bash command?
+echo $((73 + 13))",96,86,69,105,B,DevOps,Shell Scripting,20
+Q00770,"What is the output of the following Bash command?
+echo $((82 - 67))",16,18,23,15,D,DevOps,Shell Scripting,23
+Q00771,"What is the output of the following Bash command?
+echo $((79 * 65))",4694,5105,6017,5135,D,DevOps,Shell Scripting,17
+Q00772,"What is the output of the following Bash command?
+echo $((33 - 82))",-49,-46,-47,-48,A,DevOps,Shell Scripting,32
+Q00773,"What is the output of the following Bash command?
+echo $((42 * 75))",3882,3845,3150,2992,C,DevOps,Shell Scripting,18
+Q00774,"What is the output of the following Bash command?
+echo $((30 + 25))",57,37,55,54,C,DevOps,Shell Scripting,23
+Q00775,"What is the output of the following Bash command?
+echo $((68 * 13))",1106,898,963,884,D,DevOps,Shell Scripting,33
+Q00776,"What is the output of the following Bash command?
+echo $((21 + 72))",118,82,93,102,C,DevOps,Shell Scripting,35
+Q00777,How many usable host IP addresses are available in a subnet with a /29 CIDR prefix?,10,6,8,2,B,DevOps,Networking,46
+Q00778,"What is the output of the following Bash command?
+echo $((34 + 58))",81,92,68,95,B,DevOps,Shell Scripting,35
+Q00779,"What is the output of the following Bash command?
+echo $((78 + 95))",181,215,173,135,C,DevOps,Shell Scripting,19
+Q00780,"What is the output of the following Bash command?
+echo $((79 - 8))",69,85,53,71,D,DevOps,Shell Scripting,29
+Q00781,"What does the following cron expression mean?
+30 2 * * *",Runs once every day at 13:30,Runs once every day at 23:30,Runs once every day at 02:30,Runs once every week on Sunday,C,DevOps,CI/CD,55
+Q00782,Which Kubernetes object stores sensitive data such as passwords or API keys?,Secret,Pod,Service,ConfigMap,A,DevOps,Kubernetes,43
+Q00783,"What is the output of the following Bash command?
+echo $((54 + 20))",91,52,64,74,D,DevOps,Shell Scripting,35
+Q00784,Which AWS service provides managed relational database hosting?,Amazon RDS,Amazon Redshift,Amazon S3,Amazon DynamoDB,A,DevOps,Cloud Computing (AWS),40
+Q00785,"What is the output of the following Bash command?
+echo $((51 + 94))",107,110,145,149,C,DevOps,Shell Scripting,17
+Q00786,"What is the output of the following Bash script?
+for i in $(seq 1 8); do echo $i; done | wc -l",3,7,8,11,C,DevOps,Shell Scripting,29
+Q00787,"What is the output of the following Bash command?
+echo $((39 - 42))",-3,1,0,2,A,DevOps,Shell Scripting,32
+Q00788,"What is the output of the following Bash command?
+echo $((97 - 53))",60,43,44,58,C,DevOps,Shell Scripting,34
+Q00789,"What is the output of the following Bash command?
+echo $((100 - 66))",30,35,34,39,C,DevOps,Shell Scripting,15
+Q00790,"What is the output of the following Bash command?
+echo $((56 + 62))",88,118,104,129,B,DevOps,Shell Scripting,18
+Q00791,"What is the output of the following Bash command?
+echo $((32 + 17))",64,35,49,57,C,DevOps,Shell Scripting,22
+Q00792,"What is the output of the following Bash command?
+echo $((87 + 76))",181,203,163,172,C,DevOps,Shell Scripting,19
+Q00793,"What is the output of the following Bash command?
+echo $((98 * 56))",5442,5416,5488,6173,C,DevOps,Shell Scripting,18
+Q00794,"What is the output of the following Bash command?
+echo $((36 + 77))",122,121,113,124,C,DevOps,Shell Scripting,31
+Q00795,What is the default port number used by HTTP?,80,22,443,8080,A,DevOps,Networking,36
+Q00796,"What is the output of the following Bash command?
+echo $((66 + 71))",135,173,137,143,C,DevOps,Shell Scripting,33
+Q00797,"What is the output of the following Bash command?
+echo $((47 + 11))",62,58,66,50,B,DevOps,Shell Scripting,32
+Q00798,"What is the output of the following Bash command?
+echo $((62 - 50))",13,11,9,12,D,DevOps,Shell Scripting,15
+Q00799,Which Dockerfile instruction copies files from the host machine into the image?,RUN,COPY,FROM,VOLUME,B,DevOps,Docker,21
+Q00800,"What is the output of the following Bash command?
+echo $((41 * 40))",1970,1660,1640,1850,C,DevOps,Shell Scripting,21
+Q00801,"What is the output of the following Bash command?
+echo $((53 * 89))",5173,4717,5362,5449,B,DevOps,Shell Scripting,34
+Q00802,How many usable host IP addresses are available in a subnet with a /27 CIDR prefix?,17,30,34,42,B,DevOps,Networking,64
+Q00803,"What is the output of the following Bash command?
+echo $((19 * 3))",48,63,61,57,D,DevOps,Shell Scripting,15
+Q00804,"What is the output of the following Bash command?
+echo $((21 + 49))",64,85,52,70,D,DevOps,Shell Scripting,23
+Q00805,Which protocol automatically assigns IP addresses to devices on a network?,NAT,DHCP,DNS,SSH,B,DevOps,Networking,41
+Q00806,"What is the output of the following Bash command?
+echo $((3 + 37))",25,55,52,40,D,DevOps,Shell Scripting,22
+Q00807,"What is the output of the following Bash command?
+echo $((50 * 31))",1550,1767,1775,1920,A,DevOps,Shell Scripting,33
+Q00808,"What is the output of the following Bash command?
+echo $((55 * 35))",1556,2363,2247,1925,D,DevOps,Shell Scripting,24
+Q00809,"What is the output of the following Bash command?
+echo $((19 * 20))",474,380,327,434,B,DevOps,Shell Scripting,22
+Q00810,"What is the output of the following Bash command?
+echo $((75 * 80))",6385,5480,6000,6761,C,DevOps,Shell Scripting,19
+Q00811,"What is the output of the following Bash command?
+echo $((1 + 34))",35,22,23,32,A,DevOps,Shell Scripting,29
+Q00812,"What is the output of the following Bash command?
+echo $((53 * 14))",742,804,824,622,A,DevOps,Shell Scripting,28
+Q00813,"What is the output of the following Bash command?
+echo $((29 - 58))",-27,-28,-29,-26,C,DevOps,Shell Scripting,24
+Q00814,"What is the output of the following Bash command?
+echo $((44 * 41))",2062,1804,1677,2202,B,DevOps,Shell Scripting,19
+Q00815,Which Linux command is used to change file ownership?,chown,chgrp only,umask,chmod,A,DevOps,Linux Commands,29
+Q00816,"What is the output of the following Bash command?
+echo $((68 + 58))",156,105,134,126,D,DevOps,Shell Scripting,15
+Q00817,"What is the output of the following Bash command?
+echo $((60 * 41))",2460,2989,2075,2950,A,DevOps,Shell Scripting,27
+Q00818,"What is the output of the following Bash command?
+echo $((98 - 55))",43,37,47,34,A,DevOps,Shell Scripting,24
+Q00819,"What is the output of the following Bash command?
+echo $((44 * 18))",974,872,656,792,D,DevOps,Shell Scripting,30
+Q00820,Which Linux command manages and controls systemd services?,init,chkconfig only,systemctl,service (legacy only),C,DevOps,Linux Commands,34
+Q00821,"What is the output of the following Bash command?
+echo $((40 - 14))",22,36,31,26,D,DevOps,Shell Scripting,35
+Q00822,"What does the following cron expression mean?
+45 21 * * *",Runs once every day at 21:45,Runs once every day at 20:45,Runs once every day at 07:45,Runs once every day at 01:45,A,DevOps,CI/CD,39
+Q00823,Which Linux command displays disk usage of files and directories?,lsblk,df,free,du,D,DevOps,Linux Commands,32
+Q00824,"What is the output of the following Bash command?
+echo $((45 * 41))",1845,1629,1541,1479,A,DevOps,Shell Scripting,16
+Q00825,Which Linux command lists files and directories in the current directory?,ls,cat,cd,pwd,A,DevOps,Linux Commands,20
+Q00826,"What is the output of the following Bash command?
+echo $((39 * 42))",1630,1638,1410,1225,B,DevOps,Shell Scripting,24
+Q00827,"What is the output of the following Bash command?
+echo $((59 - 65))",-3,0,-6,-4,C,DevOps,Shell Scripting,30
+Q00828,"What does the following cron expression mean?
+15 13 * * *",Runs once every minute,Runs once every day at 15:15,Runs once every day at 13:15,Runs once every day at 12:15,C,DevOps,CI/CD,49
+Q00829,Which Linux command is a powerful text-processing tool often used for column extraction and reporting?,tr,awk,sed,grep,B,DevOps,Linux Commands,25
+Q00830,"What is the output of the following Bash command?
+echo $((18 - 95))",-76,-74,-77,-75,C,DevOps,Shell Scripting,15
+Q00831,Which Linux command displays the current working directory?,cd,pwd,find,ls,B,DevOps,Linux Commands,24
+Q00832,"What is the output of the following Bash command?
+echo $((52 + 95))",122,147,155,176,B,DevOps,Shell Scripting,33
+Q00833,"What is the output of the following Bash command?
+echo $((13 + 47))",68,44,60,67,C,DevOps,Shell Scripting,20
+Q00834,"What is the output of the following Bash command?
+echo $((61 * 17))",1092,1037,897,826,B,DevOps,Shell Scripting,25
+Q00835,"What is the output of the following Bash command?
+echo $((19 * 74))",1561,1537,1406,1658,C,DevOps,Shell Scripting,24
+Q00836,"What is the output of the following Bash command?
+echo $((100 + 91))",180,191,152,181,B,DevOps,Shell Scripting,35
+Q00837,"What is the output of the following Bash command?
+echo $((56 - 91))",-32,-35,-34,-33,B,DevOps,Shell Scripting,24
+Q00838,"What is the output of the following Bash command?
+echo $((99 * 32))",3608,3747,2789,3168,D,DevOps,Shell Scripting,20
+Q00839,"What is the output of the following Bash command?
+echo $((72 - 31))",45,36,41,54,C,DevOps,Shell Scripting,18
+Q00840,"What is the output of the following Bash command?
+echo $((8 * 46))",368,304,378,459,A,DevOps,Shell Scripting,17
+Q00841,"What is the output of the following Bash command?
+echo $((5 * 94))",374,503,411,470,D,DevOps,Shell Scripting,33
+Q00842,"What does the following cron expression mean?
+15 1 * * *",Runs once every day at 01:15,Runs once every day at 04:15,Runs once every week on Sunday,Runs once every day at 21:15,A,DevOps,CI/CD,41
+Q00843,"What does the following cron expression mean?
+30 17 * * *",Runs once every day at 01:30,Runs once every day at 15:30,Runs once every day at 17:30,Runs once every day at 07:30,C,DevOps,CI/CD,39
+Q00844,"What is the output of the following Bash command?
+echo $((53 + 33))",64,73,88,86,D,DevOps,Shell Scripting,21
+Q00845,"What is the output of the following Bash command?
+echo $((12 * 13))",154,173,156,113,C,DevOps,Shell Scripting,28
+Q00846,"What is the output of the following Bash command?
+echo $((98 + 96))",226,177,194,193,C,DevOps,Shell Scripting,27
+Q00847,"What is the output of the following Bash command?
+echo $((79 - 3))",73,62,76,56,C,DevOps,Shell Scripting,25
+Q00848,What is the purpose of docker-compose?,Replacing Dockerfiles entirely,Defining and running multi-container Docker applications using a single YAML configuration file,Monitoring container CPU usage,Building a single Docker image faster,B,DevOps,Docker,35
+Q00849,"What is the output of the following Bash command?
+echo $((38 * 16))",683,470,608,748,C,DevOps,Shell Scripting,17
+Q00850,"What is the output of the following Bash command?
+echo $((51 + 79))",144,130,152,165,B,DevOps,Shell Scripting,15
+Q00851,"What is the output of the following Bash command?
+echo $((92 + 19))",111,87,119,124,A,DevOps,Shell Scripting,32
+Q00852,"What is the output of the following Bash command?
+echo $((22 + 8))",41,30,23,42,B,DevOps,Shell Scripting,28
+Q00853,"What is the output of the following Bash command?
+echo $((79 + 43))",119,123,100,122,D,DevOps,Shell Scripting,27
+Q00854,"What is the output of the following Bash command?
+echo $((62 * 84))",4948,5500,4892,5208,D,DevOps,Shell Scripting,20
+Q00855,"What is the output of the following Bash command?
+echo $((88 * 20))",1760,1757,2152,1548,A,DevOps,Shell Scripting,35
+Q00856,"What is the output of the following Bash command?
+echo $((21 - 20))",1,2,4,6,A,DevOps,Shell Scripting,18
+Q00857,"What is the output of the following Bash command?
+echo $((24 - 43))",-19,-18,-16,-17,A,DevOps,Shell Scripting,26
+Q00858,"What is the output of the following Bash command?
+echo $((29 * 78))",2005,1918,2262,2122,C,DevOps,Shell Scripting,34
+Q00859,"What is the output of the following Bash command?
+echo $((14 - 15))",4,1,0,-1,D,DevOps,Shell Scripting,15
+Q00860,Which Kubernetes object manages a desired number of identical Pod replicas and handles rolling updates?,ConfigMap,Namespace,Service,Deployment,D,DevOps,Kubernetes,57
+Q00861,Which Docker command starts a new container from an image?,docker build,docker exec,docker run,docker start,C,DevOps,Docker,25
+Q00862,"What is the output of the following Bash command?
+echo $((20 + 14))",42,39,32,34,D,DevOps,Shell Scripting,29
+Q00863,"What is the output of the following Bash command?
+echo $((10 + 21))",27,31,32,19,B,DevOps,Shell Scripting,29
+Q00864,"What is the output of the following Bash command?
+echo $((15 - 94))",-78,-76,-79,-77,C,DevOps,Shell Scripting,35
+Q00865,"What does the following cron expression mean?
+0 15 * * *",Runs once every week on Sunday,Runs once every day at 17:00,Runs once every day at 11:00,Runs once every day at 15:00,D,DevOps,CI/CD,53
+Q00866,"What is the output of the following Bash command?
+echo $((20 - 52))",-30,-32,-31,-29,B,DevOps,Shell Scripting,20
+Q00867,"What does the following cron expression mean?
+45 20 * * *",Runs once every hour at minute 0,Runs once every day at 19:45,Runs once every day at 18:45,Runs once every day at 20:45,D,DevOps,CI/CD,45
+Q00868,"What is the output of the following Bash command?
+echo $((53 * 82))",4486,4346,4762,5409,B,DevOps,Shell Scripting,16
+Q00869,"What is the output of the following Bash command?
+echo $((34 - 22))",9,14,12,15,C,DevOps,Shell Scripting,31
+Q00870,"What is the output of the following Bash command?
+echo $((45 - 34))",17,9,11,8,C,DevOps,Shell Scripting,22
+Q00871,Which Dockerfile instruction executes a command at image build time?,EXPOSE,RUN,ENTRYPOINT,CMD,B,DevOps,Docker,35
+Q00872,"What is the output of the following Bash command?
+echo $((99 + 53))",116,125,191,152,D,DevOps,Shell Scripting,15
+Q00873,Which Git command creates a new branch?,git switch only,git checkout -b only,git branch,git merge,C,DevOps,Git Version Control,42
+Q00874,"What is the output of the following Bash command?
+echo $((19 * 98))",1460,1862,2167,2108,B,DevOps,Shell Scripting,26
+Q00875,"What is the output of the following Bash command?
+echo $((70 + 50))",128,149,120,132,C,DevOps,Shell Scripting,22
+Q00876,"What is the output of the following Bash command?
+echo $((71 - 38))",30,21,36,33,D,DevOps,Shell Scripting,33
+Q00877,"What is the output of the following Bash command?
+echo $((17 + 54))",71,52,64,62,A,DevOps,Shell Scripting,23
+Q00878,"What is the output of the following Bash command?
+echo $((54 - 40))",15,14,18,17,B,DevOps,Shell Scripting,23
+Q00879,"What does the following cron expression mean?
+15 8 * * *",Runs once every day at 08:15,Runs once every day at 19:15,Runs once every day at 10:15,Runs once every day at 15:15,A,DevOps,CI/CD,38
+Q00880,What is the purpose of a Docker volume?,To compress the image size,To define network ports,"To persist data generated by and used by containers, independent of the container lifecycle",To schedule container restarts,C,DevOps,Docker,25
+Q00881,"What is the output of the following Bash command?
+echo $((93 - 27))",73,56,81,66,D,DevOps,Shell Scripting,35
+Q00882,"What is the output of the following Bash command?
+echo $((48 + 79))",148,125,101,127,D,DevOps,Shell Scripting,34
+Q00883,"What is the output of the following Bash command?
+echo $((66 - 40))",33,19,21,26,D,DevOps,Shell Scripting,24
+Q00884,"What is the output of the following Bash command?
+echo $((92 * 82))",7192,9130,7544,6497,C,DevOps,Shell Scripting,22
+Q00885,"What is the output of the following Bash command?
+echo $((87 + 33))",89,115,125,120,D,DevOps,Shell Scripting,20
+Q00886,"What is the output of the following Bash command?
+echo $((42 - 3))",31,39,47,41,B,DevOps,Shell Scripting,26
+Q00887,"What is the output of the following Bash command?
+echo $((64 - 18))",46,44,37,54,A,DevOps,Shell Scripting,35
+Q00888,"What does the following cron expression mean?
+0 23 * * *",Runs once every minute,Runs once every day at 06:00,Runs once every day at 20:00,Runs once every day at 23:00,D,DevOps,CI/CD,57
+Q00889,"What is the output of the following Bash command?
+echo $((34 * 100))",3103,3400,2564,2745,B,DevOps,Shell Scripting,32
+Q00890,"What is the output of the following Bash command?
+echo $((46 - 98))",-49,-52,-51,-50,B,DevOps,Shell Scripting,25
+Q00891,"What is the output of the following Bash command?
+echo $((85 - 68))",14,18,17,22,C,DevOps,Shell Scripting,27
+Q00892,"What is the output of the following Bash command?
+echo $((98 + 56))",161,154,114,158,B,DevOps,Shell Scripting,34
+Q00893,"What is the output of the following Bash command?
+echo $((93 + 82))",205,175,177,132,B,DevOps,Shell Scripting,22
+Q00894,"What is the output of the following Bash command?
+echo $((5 - 24))",-17,-19,-16,-18,B,DevOps,Shell Scripting,23
+Q00895,"What is the output of the following Bash command?
+echo $((34 * 17))",460,459,589,578,D,DevOps,Shell Scripting,35
+Q00896,"What is the output of the following Bash command?
+echo $((57 + 54))",111,106,97,104,A,DevOps,Shell Scripting,33
+Q00897,"What is the output of the following Bash command?
+echo $((20 + 10))",30,23,42,28,A,DevOps,Shell Scripting,32
+Q00898,"What is the output of the following Bash command?
+echo $((91 + 95))",186,215,157,155,A,DevOps,Shell Scripting,22
+Q00899,"What does the following cron expression mean?
+30 5 * * *",Runs once every day at 14:30,Runs once every day at 11:30,Runs once every day at 05:30,Runs once every day at 10:30,C,DevOps,CI/CD,56
+Q00900,"What is the output of the following Bash command?
+echo $((14 + 91))",117,109,114,105,D,DevOps,Shell Scripting,30
+Q00901,"What does the following cron expression mean?
+45 22 * * *",Runs once every day at 10:45,Runs once every day at 02:45,Runs once every day at 19:45,Runs once every day at 22:45,D,DevOps,CI/CD,47
+Q00902,"What is the output of the following Bash command?
+echo $((83 + 76))",164,149,159,156,C,DevOps,Shell Scripting,28
+Q00903,"What is the output of the following Bash command?
+echo $((65 + 74))",119,152,117,139,D,DevOps,Shell Scripting,24
+Q00904,"What is the output of the following Bash command?
+echo $((80 + 79))",193,151,125,159,D,DevOps,Shell Scripting,16
+Q00905,"What is the output of the following Bash command?
+echo $((64 - 77))",-13,-12,-10,-11,A,DevOps,Shell Scripting,18
+Q00906,What does a firewall primarily do?,Compresses HTTP responses,Speeds up DNS resolution,Balances load across servers,Filters incoming and outgoing network traffic based on defined security rules,D,DevOps,Networking,36
+Q00907,"What is the output of the following Bash command?
+echo $((29 + 3))",36,20,22,32,D,DevOps,Shell Scripting,20
+Q00908,How many usable host IP addresses are available in a subnet with a /20 CIDR prefix?,"3,813","4,727","4,094","3,707",C,DevOps,Networking,58
+Q00909,"What is the output of the following Bash command?
+echo $((3 * 2))",0,10,6,9,C,DevOps,Shell Scripting,22
+Q00910,"What is the output of the following Bash command?
+echo $((91 + 3))",94,114,73,118,A,DevOps,Shell Scripting,31
+Q00911,Which transport layer protocol is connectionless and prioritizes speed over reliability?,TCP,UDP,HTTP,FTP,B,DevOps,Networking,18
+Q00912,"What is the output of the following Bash command?
+echo $((67 - 27))",40,44,37,27,A,DevOps,Shell Scripting,16
+Q00913,"What is the output of the following Bash command?
+echo $((37 + 68))",98,105,125,78,B,DevOps,Shell Scripting,31
+Q00914,"What is the output of the following Bash command?
+echo $((59 * 1))",59,60,48,52,A,DevOps,Shell Scripting,27
+Q00915,"What does the following cron expression mean?
+15 23 * * *",Runs once every day at 23:15,Runs once every day at 15:15,Runs once every day at 22:15,Runs once every day at 19:15,A,DevOps,CI/CD,46
+Q00916,"What is the output of the following Bash command?
+echo $((22 - 35))",-13,-11,-12,-10,A,DevOps,Shell Scripting,22
+Q00917,"What is the output of the following Bash command?
+echo $((35 - 42))",-5,-7,-4,-6,B,DevOps,Shell Scripting,32
+Q00918,"What is the output of the following Bash command?
+echo $((44 - 31))",20,13,18,19,B,DevOps,Shell Scripting,21
+Q00919,"What does the following cron expression mean?
+30 21 * * *",Runs once every day at 20:30,Runs once every day at 09:30,Runs once every hour at minute 45,Runs once every day at 21:30,D,DevOps,CI/CD,50
+Q00920,Which HTTP status code indicates an unhandled server-side error?,404 Not Found,500 Internal Server Error,400 Bad Request,200 OK,B,DevOps,Networking,26
+Q00921,"What is the output of the following Bash command?
+echo $((90 - 96))",0,-6,-4,-3,B,DevOps,Shell Scripting,20
+Q00922,"What is the output of the following Bash command?
+echo $((39 * 62))",2313,2892,2420,2418,D,DevOps,Shell Scripting,25
+Q00923,"What does the following cron expression mean?
+45 2 * * *",Runs once every day at 07:45,Runs once every day at 11:45,Runs once every day at 02:45,Runs once every day at 05:45,C,DevOps,CI/CD,43
+Q00924,"What does the following cron expression mean?
+45 15 * * *",Runs once every day at 18:45,Runs once every day at 15:45,Runs once every day at 09:45,Runs once every minute,B,DevOps,CI/CD,38
+Q00925,"What is the output of the following Bash command?
+echo $((16 * 20))",320,283,308,305,A,DevOps,Shell Scripting,15
+Q00926,Which Kubernetes object is used for stateful applications requiring stable network identity and persistent storage per replica?,DaemonSet,Deployment,StatefulSet,ConfigMap,C,DevOps,Kubernetes,47
+Q00927,"What is the output of the following Bash command?
+echo $((37 + 57))",89,72,118,94,D,DevOps,Shell Scripting,28
+Q00928,"What is the output of the following Bash command?
+echo $((100 - 95))",8,5,0,11,B,DevOps,Shell Scripting,28
+Q00929,"What is the output of the following Bash command?
+echo $((42 + 36))",94,67,78,102,C,DevOps,Shell Scripting,19
+Q00930,"What is the output of the following Bash command?
+echo $((100 * 68))",6953,6277,6800,5675,C,DevOps,Shell Scripting,34
+Q00931,"What is the output of the following Bash command?
+echo $((94 + 69))",175,204,163,165,C,DevOps,Shell Scripting,18
+Q00932,"What does the following cron expression mean?
+0 17 * * *",Runs once every day at 05:00,Runs once every day at 20:00,Runs once every day at 17:00,Runs once every day at 01:00,C,DevOps,CI/CD,36
+Q00933,"What does the following cron expression mean?
+45 9 * * *",Runs once every day at 17:45,Runs once every day at 09:45,Runs once every day at 01:45,Runs once every day at 00:45,B,DevOps,CI/CD,43
+Q00934,"What is the output of the following Bash command?
+echo $((3 - 97))",-94,-91,-93,-92,A,DevOps,Shell Scripting,18
+Q00935,"What is the output of the following Bash command?
+echo $((80 - 66))",14,21,16,18,A,DevOps,Shell Scripting,19
+Q00936,"What is the output of the following Bash command?
+echo $((18 * 62))",1326,1146,1096,1116,D,DevOps,Shell Scripting,35
+Q00937,"What does the following cron expression mean?
+45 10 * * *",Runs once every day at 10:45,Runs once every day at 01:45,Runs once every hour at minute 15,Runs once every day at 22:45,A,DevOps,CI/CD,55
+Q00938,"What is the output of the following Bash command?
+echo $((87 + 41))",132,130,139,128,D,DevOps,Shell Scripting,23
+Q00939,"What does the following cron expression mean?
+0 22 * * *",Runs once every day at 22:00,Runs once every day at 18:00,Runs once every day at 20:00,Runs once every hour at minute 30,A,DevOps,CI/CD,50
+Q00940,"What does the following cron expression mean?
+30 6 * * *",Runs once every day at 08:30,Runs once every day at 21:30,Runs once every day at 04:30,Runs once every day at 06:30,D,DevOps,CI/CD,51
+Q00941,"What is the output of the following Bash command?
+echo $((23 * 63))",1449,1228,1413,1215,A,DevOps,Shell Scripting,16
+Q00942,"What is the output of the following Bash command?
+echo $((28 - 82))",-53,-52,-51,-54,D,DevOps,Shell Scripting,29
+Q00943,"What is the output of the following Bash command?
+echo $((2 + 49))",39,51,57,60,B,DevOps,Shell Scripting,32
+Q00944,"What is the output of the following Bash command?
+echo $((69 - 80))",-9,-10,-11,-8,C,DevOps,Shell Scripting,31
+Q00945,"What is the output of the following Bash command?
+echo $((65 * 45))",3393,2827,2676,2925,D,DevOps,Shell Scripting,31
+Q00946,"What does the following cron expression mean?
+30 14 * * *",Runs once every day at 03:30,Runs once every day at 08:30,Runs once every day at 15:30,Runs once every day at 14:30,D,DevOps,CI/CD,44
+Q00947,"What is the output of the following Bash command?
+echo $((48 * 26))",1196,1325,1121,1248,D,DevOps,Shell Scripting,33
+Q00948,"What is the output of the following Bash command?
+echo $((40 * 94))",4548,3760,3358,3929,B,DevOps,Shell Scripting,35
+Q00949,"What is the output of the following Bash command?
+echo $((33 + 27))",54,47,60,52,C,DevOps,Shell Scripting,15
+Q00950,"What is the output of the following Bash command?
+echo $((6 + 61))",88,54,73,67,D,DevOps,Shell Scripting,18
+Q00951,"What is the output of the following Bash command?
+echo $((77 - 6))",85,59,71,52,C,DevOps,Shell Scripting,33
+Q00952,"What is the output of the following Bash command?
+echo $((29 * 7))",243,203,176,156,B,DevOps,Shell Scripting,24
+Q00953,"What is the output of the following Bash command?
+echo $((48 * 72))",3709,3972,3857,3456,D,DevOps,Shell Scripting,35
+Q00954,Which AWS service provides resizable virtual server compute capacity in the cloud?,Amazon EC2,Amazon S3,Amazon RDS,AWS Lambda,A,DevOps,Cloud Computing (AWS),35
+Q00955,"What is the output of the following Bash command?
+echo $((46 + 23))",91,69,61,77,B,DevOps,Shell Scripting,18
+Q00956,"What is the output of the following Bash command?
+echo $((59 * 95))",5656,5876,6857,5605,D,DevOps,Shell Scripting,34
+Q00957,"What is the output of the following Bash command?
+echo $((45 + 24))",61,49,69,73,C,DevOps,Shell Scripting,28
+Q00958,"What is the output of the following Bash command?
+echo $((97 - 89))",9,12,8,2,C,DevOps,Shell Scripting,27
+Q00959,"What is the output of the following Bash command?
+echo $((62 + 68))",135,137,107,130,D,DevOps,Shell Scripting,30
+Q00960,"What is the output of the following Bash command?
+echo $((63 - 63))",0,1,2,4,A,DevOps,Shell Scripting,27
+Q00961,"What is the output of the following Bash command?
+echo $((55 * 41))",2255,1692,2491,2323,A,DevOps,Shell Scripting,19
+Q00962,"What is the output of the following Bash command?
+echo $((85 * 84))",7859,8070,7140,8220,C,DevOps,Shell Scripting,21
+Q00963,"What is the output of the following Bash command?
+echo $((7 - 63))",-56,-53,-55,-54,A,DevOps,Shell Scripting,15
+Q00964,"What is the output of the following Bash command?
+echo $((94 * 51))",4794,4667,5023,3601,A,DevOps,Shell Scripting,34
+Q00965,Which Linux command displays currently running processes in real time?,top,nice,jobs,ps,A,DevOps,Linux Commands,16
+Q00966,"What is the output of the following Bash command?
+echo $((89 * 74))",6586,6575,5908,5227,A,DevOps,Shell Scripting,26
+Q00967,"What is the output of the following Bash command?
+echo $((13 * 23))",286,246,235,299,D,DevOps,Shell Scripting,20
+Q00968,Which Git command downloads and merges changes from a remote repository?,git branch,git clone,git push,git pull,D,DevOps,Git Version Control,22
+Q00969,What is the default port number used by Redis?,6379,5432,3306,27017,A,DevOps,Networking,36
+Q00970,"What is the output of the following Bash command?
+echo $((75 - 42))",46,31,33,38,C,DevOps,Shell Scripting,16
+Q00971,"What is the output of the following Bash command?
+echo $((42 * 94))",4187,4098,3753,3948,D,DevOps,Shell Scripting,32
+Q00972,"What is the output of the following Bash command?
+echo $((34 * 30))",1020,987,1101,862,A,DevOps,Shell Scripting,31
+Q00973,What is 'Infrastructure as Code' (IaC)?,A type of container orchestration only,Writing application code that runs infrastructure dashboards,Managing and provisioning infrastructure through machine-readable configuration files rather than manual processes,Manually configuring servers via SSH,C,DevOps,CI/CD,34
+Q00974,"What is the output of the following Bash command?
+echo $((8 + 83))",67,101,91,106,C,DevOps,Shell Scripting,23
+Q00975,"What is the output of the following Bash command?
+echo $((47 * 67))",3149,3864,2843,3046,A,DevOps,Shell Scripting,29
+Q00976,"What is the output of the following Bash command?
+echo $((39 - 29))",10,17,6,14,A,DevOps,Shell Scripting,32
+Q00977,"What is the output of the following Bash command?
+echo $((62 - 54))",11,8,6,4,B,DevOps,Shell Scripting,35
+Q00978,"What is the output of the following Bash command?
+echo $((10 * 31))",332,325,310,305,C,DevOps,Shell Scripting,28
+Q00979,Which AWS service provides a managed NoSQL key-value and document database?,Amazon DynamoDB,Amazon Aurora,Amazon Redshift,Amazon RDS,A,DevOps,Cloud Computing (AWS),44
+Q00980,"What is the output of the following Bash command?
+echo $((53 - 27))",34,30,26,25,C,DevOps,Shell Scripting,19
+Q00981,"Which Git command combines changes from one branch into another, preserving full history?",git cherry-pick,git rebase,git merge,git stash,C,DevOps,Git Version Control,16
+Q00982,"What does the following cron expression mean?
+15 4 * * *",Runs once every day at 04:15,Runs once every day at 02:15,Runs once every minute,Runs once every day at 07:15,A,DevOps,CI/CD,38
+Q00983,"What is the output of the following Bash command?
+echo $((87 + 23))",97,85,110,78,C,DevOps,Shell Scripting,34
+Q00984,"What is the output of the following Bash command?
+echo $((74 * 48))",3381,4314,4030,3552,D,DevOps,Shell Scripting,29
+Q00985,"What is the output of the following Bash command?
+echo $((28 + 25))",38,53,55,52,B,DevOps,Shell Scripting,25
+Q00986,"What is the output of the following Bash command?
+echo $((25 - 73))",-45,-48,-47,-46,B,DevOps,Shell Scripting,34
+Q00987,"What is the output of the following Bash command?
+echo $((88 + 16))",103,104,76,125,B,DevOps,Shell Scripting,15
+Q00988,"What is the output of the following Bash command?
+echo $((11 - 98))",-84,-86,-87,-85,C,DevOps,Shell Scripting,33
+Q00989,"What is the output of the following Bash command?
+echo $((70 + 53))",123,126,114,113,A,DevOps,Shell Scripting,25
+Q00990,"What is the output of the following Bash script?
+for i in $(seq 1 3); do echo $i; done | wc -l",3,2,4,5,A,DevOps,Shell Scripting,25
+Q00991,"What is the output of the following Bash command?
+echo $((12 + 47))",51,59,60,76,B,DevOps,Shell Scripting,28
+Q00992,"What is the output of the following Bash command?
+echo $((38 + 18))",56,70,68,75,A,DevOps,Shell Scripting,33
+Q00993,"What is the output of the following Bash command?
+echo $((95 * 88))",9734,8360,7947,7714,B,DevOps,Shell Scripting,27
+Q00994,"What is the output of the following Bash command?
+echo $((62 + 69))",104,134,131,119,C,DevOps,Shell Scripting,22
+Q00995,"What does the following cron expression mean?
+0 13 * * *",Runs once every day at 13:00,Runs once every day at 02:00,Runs once every hour at minute 30,Runs once every day at 05:00,A,DevOps,CI/CD,47
+Q00996,"What does the following cron expression mean?
+30 0 * * *",Runs once every day at 02:30,Runs once every hour at minute 0,Runs once every day at 00:30,Runs once every day at 18:30,C,DevOps,CI/CD,35
+Q00997,"What is the output of the following Bash command?
+echo $((39 * 3))",108,117,135,113,B,DevOps,Shell Scripting,34
+Q00998,"What is the output of the following Bash command?
+echo $((53 + 90))",129,143,142,168,B,DevOps,Shell Scripting,18
+Q00999,"What is the output of the following Bash command?
+echo $((76 + 91))",167,150,129,164,A,DevOps,Shell Scripting,26
+Q01000,"What is the output of the following Bash command?
+echo $((75 + 39))",116,82,114,83,C,DevOps,Shell Scripting,30

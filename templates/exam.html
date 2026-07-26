@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Examination</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<style>
+
+.header-card{
+    background:#eef6ff;
+    border-left:6px solid #1f4e79;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.progress-container{
+    width:100%;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:15px;
+}
+
+.progress-bar{
+    width:0%;
+    height:20px;
+    background:#28a745;
+    transition:.4s;
+}
+
+.sticky-submit{
+    position:sticky;
+    bottom:20px;
+    text-align:center;
+    padding:15px;
+    background:white;
+}
+
+.question{
+    background:white;
+    border-radius:10px;
+    padding:20px;
+    margin:20px 0;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+.question h3{
+    color:#1f4e79;
+}
+
+.timer{
+    color:red;
+    font-size:35px;
+    text-align:center;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+.answer-count{
+    font-size:18px;
+    text-align:center;
+    margin-top:10px;
+    font-weight:bold;
+    color:#1f4e79;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎓 AI Student Assessment Portal</h1>
+
+<div class="header-card">
+
+<h2>Welcome {{ student_name }}</h2>
+
+<p><strong>Domain :</strong> {{ domain }}</p>
+
+<p><strong>Difficulty :</strong> {{ difficulty }}</p>
+
+<div class="timer">
+
+⏰ <span id="timer">30:00</span>
+
+</div>
+
+<div class="answer-count">
+
+Answered :
+<span id="answered">0</span> /
+{{ questions|length }}
+
+</div>
+
+<div class="progress-container">
+
+<div class="progress-bar" id="progressBar"></div>
+
+</div>
+
+</div>
+
+<form action="/submit" method="POST">
+
+{% for question in questions %}
+
+<div class="question">
+
+<h3>Question {{ loop.index }}</h3>
+
+<p>{{ question.question_text }}</p>
+
+<label>
+<input type="radio" name="{{ question.question_id }}" value="a">
+{{ question.option_a }}
+</label>
+
+<label>
+<input type="radio" name="{{ question.question_id }}" value="b">
+{{ question.option_b }}
+</label>
+
+<label>
+<input type="radio" name="{{ question.question_id }}" value="c">
+{{ question.option_c }}
+</label>
+
+<label>
+<input type="radio" name="{{ question.question_id }}" value="d">
+{{ question.option_d }}
+</label>
+
+</div>
+
+{% endfor %}
+
+<div class="sticky-submit">
+
+<button type="submit">
+
+✅ Submit Exam
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+<script>
+
+// ===============================
+// 30 Minute Timer
+// ===============================
+
+let timeLeft = 30 * 60;
+
+const timer = document.getElementById("timer");
+
+const countdown = setInterval(function(){
+
+let minutes = Math.floor(timeLeft/60);
+
+let seconds = timeLeft%60;
+
+timer.innerHTML =
+String(minutes).padStart(2,'0')
++
+":"
++
+String(seconds).padStart(2,'0');
+
+timeLeft--;
+
+if(timeLeft<0){
+
+clearInterval(countdown);
+
+alert("Time is up! Exam Submitted.");
+
+document.querySelector("form").submit();
+
+}
+
+},1000);
+
+// ===============================
+// Progress Bar
+// ===============================
+
+const radios = document.querySelectorAll("input[type=radio]");
+
+function updateProgress(){
+
+const names = new Set();
+
+document.querySelectorAll("input[type=radio]:checked").forEach(r=>{
+
+names.add(r.name);
+
+});
+
+let answered = names.size;
+
+let total = {{ questions|length }};
+
+document.getElementById("answered").innerHTML = answered;
+
+document.getElementById("progressBar").style.width =
+(answered/total)*100 + "%";
+
+}
+
+radios.forEach(r=>{
+
+r.addEventListener("change",updateProgress);
+
+});
+
+</script>
+
+</body>
+
+</html>

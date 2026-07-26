@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Login</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Login</h1>
+
+    <hr><br>
+
+    <form action="/exam" method="POST">
+
+        <label><strong>Student Name</strong></label>
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Enter your name"
+            required
+            style="width:100%;padding:12px;margin:10px 0 20px;border-radius:8px;border:1px solid #ccc;"
+        >
+
+        <label><strong>Select Domain</strong></label>
+
+        <select
+            name="domain"
+            required
+            style="width:100%;padding:12px;margin:10px 0 20px;border-radius:8px;border:1px solid #ccc;"
+        >
+            <option value="">Choose Domain</option>
+            <option value="aiml">AI & Machine Learning</option>
+            <option value="data_analyst">Data Analyst</option>
+            <option value="dsa">Data Structures</option>
+            <option value="devops">DevOps</option>
+            <option value="full_stack">Full Stack</option>
+            <option value="aptitude">Aptitude</option>
+        </select>
+
+        <label><strong>Select Difficulty</strong></label>
+
+        <select
+            name="difficulty"
+            required
+            style="width:100%;padding:12px;margin:10px 0 20px;border-radius:8px;border:1px solid #ccc;"
+        >
+            <option value="">Choose Difficulty</option>
+            <option value="Easy">Easy</option>
+            <option value="Medium">Medium</option>
+            <option value="Hard">Hard</option>
+        </select>
+
+        <label><strong>Number of Questions</strong></label>
+
+        <input
+            type="number"
+            name="num_questions"
+            min="5"
+            max="20"
+            value="10"
+            required
+            style="width:100%;padding:12px;margin:10px 0 25px;border-radius:8px;border:1px solid #ccc;"
+        >
+
+        <center>
+
+            <button type="submit">
+
+                🚀 Start Exam
+
+            </button>
+
+        </center>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>

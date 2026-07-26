@@ -1,0 +1,6 @@
+question_id,question_text,option_a,option_b,option_c,option_d,correct_answer,domain,topic,difficulty_level,Domain,Difficulty
+q00467,"what is the euclidean distance between points a = [-7, 6, -2] and b = [-3, 0, -7] (rounded to 2 decimal places)?",9.88,8.77,7.77,11.46,b,aiml,mathematics for ml,35,aiml,easy
+q00278,what is the main goal of principal component analysis (pca)?,reducing dimensionality while preserving as much variance as possible,labeling unlabeled data,increasing the number of features,tuning hyperparameters automatically,a,aiml,machine learning fundamentals,22,aiml,easy
+q00664,"a binary classifier produces the following confusion matrix values: tp=178, fp=74, fn=39, tn=35. what is the f1-score (as a percentage, 2 decimal places)?",67.73%,80.08%,75.91%,74.01%,c,aiml,evaluation metrics,40,aiml,easy
+q00809,"what is the dot product of vectors a = [7, -9, -3] and b = [10, -2, 1]?",59,74,90,85,d,aiml,mathematics for ml,36,aiml,easy
+q00003,"what is the dot product of vectors a = [3, -7, 1] and b = [8, 2, 2]?",5,10,12,13,c,aiml,mathematics for ml,36,aiml,easy

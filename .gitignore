@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+myenv/
+myenv311/
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+
+# Database cache
+*.db-journal
+
+# Python cache
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db

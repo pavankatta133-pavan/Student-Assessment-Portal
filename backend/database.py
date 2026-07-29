@@ -35,30 +35,44 @@ def create_tables():
     cursor = conn.cursor()
 
     cursor.execute("""
-        CREATE TABLE IF NOT EXISTS exam_results(
+    CREATE TABLE IF NOT EXISTS exam_results(
 
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
 
-            student_name TEXT,
+        student_name TEXT NOT NULL,
 
-            domain TEXT,
+        domain TEXT NOT NULL,
 
-            difficulty TEXT,
+        difficulty TEXT NOT NULL,
 
-            score INTEGER,
+        score INTEGER NOT NULL,
 
-            total INTEGER,
+        total INTEGER NOT NULL,
 
-            percentage REAL,
+        percentage REAL NOT NULL,
 
-            risk_level TEXT,
+        risk_level TEXT NOT NULL,
 
-            exam_date TEXT,
+        exam_date TEXT NOT NULL,
 
-            log_file TEXT
+        log_file TEXT,
 
-        )
+        video_file TEXT
+
+    )
     """)
+
+    # ==========================================
+    # ADD video_file COLUMN IF NOT EXISTS
+    # ==========================================
+
+    cursor.execute("PRAGMA table_info(exam_results)")
+    columns = [column[1] for column in cursor.fetchall()]
+
+    if "video_file" not in columns:
+        cursor.execute(
+            "ALTER TABLE exam_results ADD COLUMN video_file TEXT"
+        )
 
     conn.commit()
     conn.close()
@@ -78,7 +92,8 @@ def save_result(
     total,
     percentage,
     risk_level,
-    log_file
+    log_file,
+    video_file=""
 ):
 
     conn = get_connection()
@@ -94,9 +109,10 @@ def save_result(
             percentage,
             risk_level,
             exam_date,
-            log_file
+            log_file,
+            video_file
         )
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     """, (
         student_name,
         domain,
@@ -106,15 +122,16 @@ def save_result(
         percentage,
         risk_level,
         datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        log_file
+        log_file,
+        video_file
     ))
 
     conn.commit()
     conn.close()
 
+    print("=" * 50)
     print("Result Saved Successfully")
-
-
+    print("=" * 50)
 # =====================================================
 # GET ALL RESULTS
 # =====================================================
@@ -226,3 +243,9 @@ def search_student(student_name):
     conn.close()
 
     return results
+# =====================================================
+# MAIN
+# =====================================================
+
+if __name__ == "__main__":
+    create_tables()

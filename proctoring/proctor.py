@@ -3,6 +3,8 @@ import mediapipe as mp
 from ultralytics import YOLO
 from violation_logger import log_violation, set_log_file
 import os
+import os
+from datetime import datetime
 
 # ======================================================
 # INITIALIZE MEDIAPIPE
@@ -48,7 +50,58 @@ print("YOLO Model Loaded Successfully")
 # START CAMERA
 # ======================================================
 
-cap = cv2.VideoCapture(0)
+cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
+
+if not cap.isOpened():
+    print("❌ Cannot open webcam")
+    exit()
+
+# Webcam Resolution
+frame_width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
+frame_height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+
+# If webcam returns 0, use default
+if frame_width == 0:
+    frame_width = 640
+
+if frame_height == 0:
+    frame_height = 480
+
+print(f"Resolution : {frame_width} x {frame_height}")
+
+# ======================================================
+# RECORDINGS FOLDER
+# ======================================================
+
+recording_folder = os.path.join(BASE_DIR, "recordings")
+os.makedirs(recording_folder, exist_ok=True)
+
+video_file = os.path.join(
+    recording_folder,
+    f"exam_{datetime.now().strftime('%Y%m%d_%H%M%S')}.avi"
+)
+
+# ======================================================
+# VIDEO WRITER
+# ======================================================
+
+fps = 20
+
+fourcc = cv2.VideoWriter_fourcc(*"MJPG")
+
+video_writer = cv2.VideoWriter(
+    video_file,
+    fourcc,
+    fps,
+    (frame_width, frame_height)
+)
+
+if not video_writer.isOpened():
+    print("❌ Video Writer Failed")
+    exit()
+
+print("✅ Recording Started")
+print(video_file)
 
 if not cap.isOpened():
     print("Unable to Open Webcam")
@@ -292,6 +345,12 @@ while True:
         2
     )
 
+      #####################################################
+    # SAVE FRAME TO VIDEO
+    #####################################################
+
+    video_writer.write(annotated_frame)
+
     #####################################################
     # SHOW WINDOW
     #####################################################
@@ -314,9 +373,20 @@ while True:
 # RELEASE
 #########################################################
 
+print("Saving Video...")
+
+video_writer.release()
+
 cap.release()
+
 cv2.destroyAllWindows()
+
+print("✅ Video Saved")
+print(video_file)
 
 print("=" * 60)
 print("AI PROCTORING STOPPED")
 print("=" * 60)
+
+print("Recording Saved Successfully")
+print("Video File:", video_file)

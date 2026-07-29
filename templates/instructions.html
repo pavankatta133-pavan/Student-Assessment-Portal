@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Instructions</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        body{
+            background:#f4f6f9;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        .instruction-box{
+            max-width:900px;
+            margin:40px auto;
+            background:white;
+            padding:30px;
+            border-radius:12px;
+            box-shadow:0 0 15px rgba(0,0,0,.15);
+        }
+
+        .instruction-box h1{
+            text-align:center;
+            color:#1e4f82;
+            margin-bottom:20px;
+        }
+
+        .instruction-box h3{
+            margin-top:20px;
+            color:#0b4c8c;
+        }
+
+        .instruction-box ul{
+            margin-left:20px;
+            line-height:1.8;
+        }
+
+        .checkbox{
+            margin-top:30px;
+            text-align:center;
+        }
+
+        button{
+            margin-top:20px;
+            padding:12px 30px;
+            font-size:18px;
+            border:none;
+            border-radius:8px;
+            background:#1e4f82;
+            color:white;
+            cursor:pointer;
+        }
+
+        button:disabled{
+            background:gray;
+            cursor:not-allowed;
+        }
+
+        button:hover:not(:disabled){
+            background:#163c64;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="instruction-box">
+
+<h1>📋 Examination Instructions</h1>
+
+<h3>General Instructions</h3>
+
+<ul>
+<li>Read every question carefully before answering.</li>
+<li>Select only one correct option.</li>
+<li>Do not refresh or close the browser during the examination.</li>
+<li>Submit your exam before leaving the page.</li>
+</ul>
+
+<h3>AI Proctoring Rules</h3>
+
+<ul>
+<li>Keep your webcam ON throughout the examination.</li>
+<li>Your face should always remain visible.</li>
+<li>Avoid looking left or right frequently.</li>
+<li>Do not use a mobile phone.</li>
+<li>Only one person should appear in front of the camera.</li>
+</ul>
+
+<h3>Risk Levels</h3>
+
+<ul>
+<li>🟢 Low Risk : 0–2 Violations</li>
+<li>🟡 Medium Risk : 3–6 Violations</li>
+<li>🔴 High Risk : More than 6 Violations</li>
+</ul>
+
+<h3>Result</h3>
+
+<ul>
+<li>Score</li>
+<li>Percentage</li>
+<li>AI Summary</li>
+<li>Risk Assessment</li>
+<li>Violation Report</li>
+</ul>
+
+<hr>
+
+<form action="/exam" method="POST">
+
+    <!-- Hidden Fields -->
+    <input type="hidden" name="name" value="{{ student_name }}">
+    <input type="hidden" name="domain" value="{{ domain }}">
+    <input type="hidden" name="difficulty" value="{{ difficulty }}">
+    <input type="hidden" name="num_questions" value="{{ total_questions }}">
+
+    <div class="checkbox">
+
+        <label>
+            <input type="checkbox" id="agree">
+            I have read and understood all the instructions.
+        </label>
+
+        <br><br>
+
+        <button id="startBtn" type="submit" disabled>
+            🚀 Start Examination
+        </button>
+
+    </div>
+
+</form>
+
+</div>
+
+<script>
+
+const checkbox = document.getElementById("agree");
+const button = document.getElementById("startBtn");
+
+checkbox.addEventListener("change", function () {
+    button.disabled = !this.checked;
+});
+
+</script>
+
+</body>
+</html>

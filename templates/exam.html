@@ -91,7 +91,21 @@
 
 <div class="timer">
 
-⏰ <span id="timer">30:00</span>
+    ⏳ Time Remaining
+
+    <br>
+
+    <span id="timer"></span>
+
+    <div class="progress-container">
+
+        <div
+            id="timerBar"
+            class="progress-bar"
+            style="background:#ff9800;">
+        </div>
+
+    </div>
 
 </div>
 
@@ -111,47 +125,89 @@ Answered :
 
 </div>
 
-<form action="/submit" method="POST">
+<form id="examForm" action="/submit" method="POST">
 
 {% for question in questions %}
 
-<div class="question">
+<div class="question question-card"
+     id="question{{ loop.index0 }}"
+     {% if loop.index0 != 0 %}style="display:none;"{% endif %}>
 
-<h3>Question {{ loop.index }}</h3>
+<h3>
+Question {{ loop.index }} of {{ questions|length }}
+</h3>
 
 <p>{{ question.question_text }}</p>
 
 <label>
-<input type="radio" name="{{ question.question_id }}" value="a">
+<input type="radio"
+       name="{{ question.question_id }}"
+       value="a">
 {{ question.option_a }}
 </label>
 
+<br><br>
+
 <label>
-<input type="radio" name="{{ question.question_id }}" value="b">
+<input type="radio"
+       name="{{ question.question_id }}"
+       value="b">
 {{ question.option_b }}
 </label>
 
+<br><br>
+
 <label>
-<input type="radio" name="{{ question.question_id }}" value="c">
+<input type="radio"
+       name="{{ question.question_id }}"
+       value="c">
 {{ question.option_c }}
 </label>
 
+<br><br>
+
 <label>
-<input type="radio" name="{{ question.question_id }}" value="d">
+<input type="radio"
+       name="{{ question.question_id }}"
+       value="d">
 {{ question.option_d }}
 </label>
+
+<br><br>
 
 </div>
 
 {% endfor %}
+<div style="text-align:center; margin:30px 0;">
 
-<div class="sticky-submit">
+    <button
+        type="button"
+        id="prevBtn"
+        onclick="previousQuestion()">
 
-<button type="submit">
+        ⬅ Previous
 
-✅ Submit Exam
+    </button>
 
-</button>
+    <button
+        type="button"
+        id="nextBtn"
+        onclick="nextQuestion()">
+
+        Next ➜
+
+    </button>
+
+</div>
+
+<div
+    class="sticky-submit"
+    id="submitSection"
+    style="display:none;">
+
+    <button type="submit">
+        ✅ Submit Exam
+    </button>
 
 </div>
 
@@ -165,7 +221,8 @@ Answered :
 // 30 Minute Timer
 // ===============================
 
-let timeLeft = 30 * 60;
+let timeLeft = {{ exam_time }};
+const totalTime = timeLeft;
 
 const timer = document.getElementById("timer");
 
@@ -181,16 +238,40 @@ String(minutes).padStart(2,'0')
 ":"
 +
 String(seconds).padStart(2,'0');
+let percent = (timeLeft / totalTime) * 100;
+
+document.getElementById("timerBar").style.width =
+percent + "%";
+if (timeLeft <= 300) {
+
+    timer.style.color = "red";
+    document.getElementById("timerBar").style.background = "red";
+
+}
+else if (timeLeft <= 600) {
+
+    timer.style.color = "orange";
+    document.getElementById("timerBar").style.background = "orange";
+
+}
+else {
+
+    timer.style.color = "green";
+    document.getElementById("timerBar").style.background = "green";
+
+}
 
 timeLeft--;
 
-if(timeLeft<0){
+if (timeLeft <= 0) {
 
-clearInterval(countdown);
+    clearInterval(countdown);
 
-alert("Time is up! Exam Submitted.");
+    timer.innerHTML = "00:00";
 
-document.querySelector("form").submit();
+    alert("Exam Time is Over!\nYour answers will be submitted automatically.");
+
+    document.getElementById("examForm").submit();
 
 }
 
@@ -228,6 +309,83 @@ radios.forEach(r=>{
 r.addEventListener("change",updateProgress);
 
 });
+// =======================================
+// QUESTION NAVIGATION
+// =======================================
+
+let currentQuestion = 0;
+
+const questions = document.querySelectorAll(".question-card");
+
+const prevBtn = document.getElementById("prevBtn");
+
+const nextBtn = document.getElementById("nextBtn");
+
+const submitSection = document.getElementById("submitSection");
+
+// Hide submit button initially
+submitSection.style.display = "none";
+
+// Update Question Display
+function updateQuestion() {
+
+    questions.forEach((question, index) => {
+
+        question.style.display =
+            index === currentQuestion ? "block" : "none";
+
+    });
+
+    // Previous button
+    if (currentQuestion === 0) {
+        prevBtn.style.display = "none";
+    } else {
+        prevBtn.style.display = "inline-block";
+    }
+
+    // Last Question
+    if (currentQuestion === questions.length - 1) {
+
+        nextBtn.style.display = "none";
+        submitSection.style.display = "block";
+
+    } else {
+
+        nextBtn.style.display = "inline-block";
+        submitSection.style.display = "none";
+
+    }
+
+}
+
+// Next Question
+function nextQuestion() {
+
+    if (currentQuestion < questions.length - 1) {
+
+        currentQuestion++;
+
+        updateQuestion();
+
+    }
+
+}
+
+// Previous Question
+function previousQuestion() {
+
+    if (currentQuestion > 0) {
+
+        currentQuestion--;
+
+        updateQuestion();
+
+    }
+
+}
+
+// Initialize
+updateQuestion();
 
 </script>
 

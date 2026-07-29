@@ -123,23 +123,31 @@
 <th>Percentage</th>
 <th>Risk</th>
 <th>Date</th>
+<th>Recording</th>
 
 </tr>
 
 {% for row in results %}
 
 <tr>
+    <td>{{ row[0] }}</td>
+    <td>{{ row[1] }}</td>
+    <td>{{ row[2] }}</td>
+    <td>{{ row[3] }}</td>
+    <td>{{ row[4] }}/{{ row[5] }}</td>
+    <td>{{ row[6] }}%</td>
+    <td>{{ row[7] }}</td>
+    <td>{{ row[8] }}</td>
 
-<td>{{ row[0] }}</td>
-<td>{{ row[1] }}</td>
-<td>{{ row[2] }}</td>
-<td>{{ row[3] }}</td>
-<td>{{ row[4] }}</td>
-<td>{{ row[5] }}</td>
-<td>{{ row[6] }}%</td>
-<td>{{ row[7] }}</td>
-<td>{{ row[8] }}</td>
-
+    <td>
+        {% if row[10] %}
+            <a href="{{ url_for('watch_video', filename=row[10]) }}" target="_blank">
+                🎥 Watch Video
+            </a>
+        {% else %}
+            No Video
+        {% endif %}
+    </td>
 </tr>
 
 {% endfor %}
